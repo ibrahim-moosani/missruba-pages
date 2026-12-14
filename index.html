@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miss Ruba Arabic: Growth, Marketing &amp; Competitor Benchmarking Strategy</title>
+<meta name="claude:search" content="A consulting-style growth strategy report for an online spoken-Arabic e-book and video subscription business. Readers navigate 20 sections with a sidebar: website audit, competitor benchmark scorecard, personas, marketing plan, funnels, financial scenarios, budget, SEO, a 90-day roadmap with checklist and KPIs. Purple and gold report design with charts and tables.">
+<meta name="description" content="Business growth, marketing and competitor benchmarking strategy for Miss Ruba Arabic, December 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+<style>
+:root{
+  color-scheme:light;
+  --purple:#4a1d6e; --purple-2:#6b3a96; --purple-3:#efe8f6; --purple-4:#f7f3fb;
+  --gold:#b8892b; --gold-2:#e7c873; --gold-3:#fbf4e2;
+  --ink:#1d1a22; --ink-2:#4a4552; --ink-3:#7a7484; --line:#e7e3ec; --bg:#ffffff; --soft:#faf9fb;
+  --red:#b3261e; --red-bg:#fdecea; --amber:#9a6700; --amber-bg:#fff4d6; --green:#1f7a4d; --green-bg:#e6f4ec;
+  --radius:14px; --shadow:0 1px 2px rgba(30,20,50,.05),0 6px 24px rgba(60,30,100,.06);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);font-size:15.5px;line-height:1.6}
+a{color:var(--purple-2)}
+a:hover{color:var(--purple)}
+/* Layout */
+.layout{display:grid;grid-template-columns:270px 1fr;min-height:100vh}
+aside.sidebar{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--purple);color:#fff;padding:22px 16px 30px}
+.brand{display:flex;gap:10px;align-items:center;margin:0 6px 18px}
+.brand .mark{width:38px;height:38px;border-radius:10px;background:var(--gold-2);color:var(--purple);display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:20px}
+.brand b{display:block;font-family:var(--serif);font-size:16px;letter-spacing:.2px}
+.brand small{opacity:.75;font-size:12px}
+.sidebar nav ol{list-style:none;margin:0;padding:0;counter-reset:n}
+.sidebar nav li{counter-increment:n}
+.sidebar nav a{display:flex;gap:10px;align-items:baseline;color:#e9def5;text-decoration:none;padding:6px 10px;border-radius:8px;font-size:13.5px}
+.sidebar nav a::before{content:counter(n,decimal-leading-zero);font-size:11px;opacity:.55;min-width:18px;font-variant-numeric:tabular-nums}
+.sidebar nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+.sidebar nav a.active{background:rgba(231,200,115,.18);color:var(--gold-2)}
+.side-actions{margin:18px 6px 0;display:grid;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:10px;padding:9px 14px;font:600 13.5px var(--sans);cursor:pointer;text-decoration:none}
+.btn-gold{background:var(--gold-2);color:var(--purple)}
+.btn-gold:hover{background:#f0d68e}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-outline{background:#fff;border-color:var(--line);color:var(--purple)}
+main{min-width:0}
+.topbar{display:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 40px 80px}
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--purple) 0%,#5b2786 60%,#6f3a99 100%);color:#fff;padding:56px 40px 46px;position:relative;overflow:hidden}
+.hero::after{content:"ع";position:absolute;right:40px;top:-30px;font-size:260px;font-family:var(--serif);color:rgba(231,200,115,.12);line-height:1}
+.hero .inner{max-width:1040px;margin:0 auto;position:relative;z-index:1}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:600;color:var(--gold-2)}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1.1;margin:10px 0 14px;max-width:820px}
+.hero p{max-width:760px;opacity:.9;margin:0 0 6px}
+.meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 12px;font-size:12.5px}
+/* Sections */
+section.report{padding-top:54px}
+.sec-head{display:flex;align-items:flex-end;gap:16px;border-bottom:2px solid var(--purple-3);padding-bottom:12px;margin-bottom:22px}
+.sec-num{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--gold);background:var(--gold-3);border-radius:8px;padding:4px 10px}
+h2{font-family:var(--serif);font-size:30px;line-height:1.15;margin:0;color:var(--purple)}
+h3{font-size:18px;margin:28px 0 10px;color:var(--ink)}
+h4{font-size:15px;margin:16px 0 6px}
+p{margin:0 0 12px}
+.lead{font-size:17px;color:var(--ink-2)}
+.muted{color:var(--ink-3)}
+small,.small{font-size:12.5px}
+/* Cards & grids */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.card.soft{background:var(--soft);box-shadow:none}
+.card.purple{background:var(--purple-4);border-color:#e2d6ef}
+.card.gold{background:var(--gold-3);border-color:#efdcae}
+.card h4{margin-top:0}
+.kpi{padding:16px 18px}
+.kpi .label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);font-weight:600}
+.kpi .value{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--purple);line-height:1.15;margin:4px 0}
+.kpi .note{font-size:12.5px;color:var(--ink-2)}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.t-red{background:var(--red-bg);color:var(--red)}
+.t-amber{background:var(--amber-bg);color:var(--amber)}
+.t-green{background:var(--green-bg);color:var(--green)}
+.t-purple{background:var(--purple-3);color:var(--purple)}
+.t-gold{background:var(--gold-3);color:var(--gold)}
+.t-grey{background:#efedf2;color:var(--ink-2)}
+.callout{border-left:4px solid var(--gold);background:var(--gold-3);padding:14px 18px;border-radius:0 12px 12px 0;margin:16px 0}
+.callout.red{border-color:var(--red);background:var(--red-bg)}
+.callout.purple{border-color:var(--purple-2);background:var(--purple-4)}
+.callout b:first-child{display:block;margin-bottom:4px}
+ul.clean{padding-left:18px;margin:6px 0 12px}
+ul.clean li{margin:3px 0}
+/* Tables */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:10px 0 18px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--purple-4);color:var(--purple);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;position:sticky;top:0}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr:hover td{background:#fcfbfd}
+tr.highlight td{background:var(--gold-3)}
+/* Details */
+details{border:1px solid var(--line);border-radius:12px;background:#fff;margin:10px 0}
+details>summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(--purple);list-style:none;display:flex;justify-content:space-between;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"+";font-size:20px;color:var(--gold)}
+details[open]>summary::after{content:"−"}
+details>.body{padding:0 16px 14px}
+/* Charts */
+.chart-box{position:relative;height:340px;margin:8px 0 6px}
+.chart-box.sm{height:280px}
+.chart-fallback{display:none;font-size:13px;color:var(--ink-3);padding:10px;border:1px dashed var(--line);border-radius:10px}
+.no-charts .chart-box{display:none}
+.no-charts .chart-fallback{display:block}
+/* Funnel */
+.funnel{display:grid;gap:6px;margin:10px 0}
+.funnel .step{margin:0 auto;padding:10px 16px;border-radius:10px;color:#fff;text-align:center;font-weight:600;font-size:13.5px}
+.funnel .step small{display:block;font-weight:400;opacity:.85;font-size:12px}
+/* Timeline */
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:14px 0 8px;position:relative}
+.timeline .phase{padding:16px 18px;border-top:6px solid var(--purple-2);background:var(--soft);border-right:1px solid #fff}
+.timeline .phase:nth-child(2){border-top-color:var(--gold)}
+.timeline .phase:nth-child(3){border-top-color:var(--green)}
+.timeline .phase h4{margin:0 0 4px}
+/* SWOT */
+.swot{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.swot .q{border-radius:14px;padding:16px 18px}
+.swot .s{background:var(--green-bg)} .swot .w{background:var(--red-bg)} .swot .o{background:var(--purple-4)} .swot .t{background:var(--amber-bg)}
+.swot h4{margin:0 0 6px}
+/* Checklist */
+.check{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:10px}
+.check:hover{background:var(--soft)}
+.check input{margin-top:4px;width:17px;height:17px;accent-color:var(--purple)}
+.check.done span{text-decoration:line-through;color:var(--ink-3)}
+.progress{height:8px;background:var(--purple-3);border-radius:999px;overflow:hidden;margin:6px 0 10px}
+.progress>div{height:100%;background:linear-gradient(90deg,var(--purple-2),var(--gold));width:0;transition:width .3s}
+/* Persona */
+.persona{border-top:5px solid var(--purple-2)}
+.persona .rank{font-family:var(--serif);font-size:13px;color:var(--gold);font-weight:700}
+.persona dl{margin:8px 0 0;display:grid;grid-template-columns:110px 1fr;gap:4px 10px;font-size:13.5px}
+.persona dt{color:var(--ink-3);font-weight:600}
+.persona dd{margin:0}
+/* Search */
+.search{width:100%;max-width:380px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;margin:4px 0 6px}
+.search:focus{outline:2px solid var(--purple-3);border-color:var(--purple-2)}
+.bar{height:8px;border-radius:999px;background:var(--purple-3);overflow:hidden;min-width:70px}
+.bar>i{display:block;height:100%;background:var(--purple-2)}
+.score-pill{font-family:var(--serif);font-weight:700;color:var(--purple)}
+.source-list li{margin:4px 0;font-size:13.5px;word-break:break-word}
+.qa{border-bottom:1px solid var(--line);padding:12px 0}
+.qa b{color:var(--purple)}
+.top5{counter-reset:t;display:grid;gap:10px}
+.top5 .item{counter-increment:t;display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:start;background:var(--purple-4);border-radius:14px;padding:14px 16px}
+.top5 .item::before{content:counter(t);font-family:var(--serif);font-size:30px;font-weight:700;color:var(--gold);line-height:1}
+footer{border-top:1px solid var(--line);margin-top:60px;padding-top:20px;font-size:12.5px;color:var(--ink-3)}
+/* Responsive */
+@media (max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:960px){
+  .layout{grid-template-columns:1fr}
+  aside.sidebar{position:fixed;inset:0 auto 0 0;width:280px;transform:translateX(-100%);transition:transform .25s;z-index:50}
+  body.nav-open aside.sidebar{transform:none;box-shadow:0 0 0 100vmax rgba(20,10,30,.4)}
+  .topbar{display:flex;position:sticky;top:0;z-index:40;background:var(--purple);color:#fff;padding:10px 16px;align-items:center;justify-content:space-between}
+  .topbar b{font-family:var(--serif)}
+  .wrap{padding:0 20px 60px}
+  .hero{padding:40px 20px}
+  .hero h1{font-size:32px}
+  .g3,.g2{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+}
+@media (max-width:600px){.g4{grid-template-columns:1fr 1fr}.swot{grid-template-columns:1fr}h2{font-size:24px}.persona dl{grid-template-columns:1fr}}
+/* Print */
+@media print{
+  @page{size:A4;margin:14mm}
+  body{font-size:11pt}
+  aside.sidebar,.topbar,.no-print,.search{display:none!important}
+  .layout{display:block}
+  .wrap{max-width:none;padding:0}
+  .hero{-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:24px}
+  .hero::after{display:none}
+  section.report{break-before:page;padding-top:0}
+  section.report#executive-summary{break-before:auto}
+  .card,.table-wrap,details,.chart-box,.persona,.swot .q,.top5 .item{break-inside:avoid}
+  details>.body{display:block!important}
+  details>summary::after{content:""}
+  .table-wrap{overflow:visible}
+  th{position:static}
+  .chart-box{height:260px}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:var(--ink);text-decoration:none}
+  .source-list a::after{content:" (" attr(href) ")";font-size:9pt;color:var(--ink-3)}
+}
+</style>
+</head>
+<body>
+<div class="topbar no-print"><b>Miss Ruba Arabic · Strategy</b><button class="btn btn-ghost" id="menuBtn" aria-label="Open navigation">☰ Sections</button></div>
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Report navigation">
+  <div class="brand"><div class="mark">ع</div><div><b>Miss Ruba Arabic</b><small>Growth strategy · Dec 2026</small></div></div>
+  <nav><ol id="navList">
+    <li><a href="#executive-summary">Executive Summary</a></li>
+    <li><a href="#business-overview">Business Overview</a></li>
+    <li><a href="#product-analysis">Product Analysis</a></li>
+    <li><a href="#website-audit">Website Audit</a></li>
+    <li><a href="#market-research">Market Research</a></li>
+    <li><a href="#competitors">Competitor Benchmarking</a></li>
+    <li><a href="#positioning">Brand Positioning</a></li>
+    <li><a href="#personas">Customer Personas</a></li>
+    <li><a href="#marketing">Marketing Strategy</a></li>
+    <li><a href="#funnel">Sales Funnel</a></li>
+    <li><a href="#pricing">Pricing and Revenue</a></li>
+    <li><a href="#forecast">Financial Forecast</a></li>
+    <li><a href="#budget">Marketing Budget</a></li>
+    <li><a href="#seo">SEO Strategy</a></li>
+    <li><a href="#roadmap">90-Day Roadmap</a></li>
+    <li><a href="#six-month">Six-Month Growth</a></li>
+    <li><a href="#twelve-month">Twelve-Month Growth</a></li>
+    <li><a href="#kpis">KPI Dashboard</a></li>
+    <li><a href="#swot">SWOT and Risks</a></li>
+    <li><a href="#recommendations">Final Recommendations</a></li>
+  </ol></nav>
+  <div class="side-actions no-print">
+    <button class="btn btn-gold" onclick="try{window.print()}catch(e){}">⎙ Print / Save as PDF</button>
+    <small style="opacity:.7;font-size:11.5px">If nothing opens, press Ctrl+P (⌘P on Mac).</small>
+    <a class="btn btn-ghost" href="#sources">Sources &amp; open questions</a>
+  </div>
+</aside>
+
+<main>
+<header class="hero">
+  <div class="inner">
+    <div class="eyebrow">Business growth · Marketing · Competitor benchmarking</div>
+    <h1>Miss Ruba Arabic: from two digital products to a profitable spoken-Arabic brand</h1>
+    <p>A practical, evidence-led growth plan for the <i>Easy Arabic with Ruba</i> e-book and the AED 30 monthly video subscription, built for a marketing budget under AED 1,000 a month.</p>
+    <div class="meta-row">
+      <span class="chip">Site audited: 14 Dec 2026</span>
+      <span class="chip">Website: missrubaarabic.com</span>
+      <span class="chip">Markets: UAE · GCC · UK · US · Canada</span>
+      <span class="chip">All forecasts are hypothetical</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<!-- 1 EXECUTIVE SUMMARY -->
+<section class="report" id="executive-summary">
+  <div class="sec-head"><span class="sec-num">01</span><h2>Executive Summary</h2></div>
+  <div class="callout red"><b>The most urgent finding: as audited, the website cannot take real payments.</b>On 14 Dec 2026, the "Buy now" button on the e-book page opened a Stripe Checkout session marked <b>"Sandbox"</b> with a <code>cs_test_</code> session ID. That is Stripe's test mode, where real cards are not charged. Until checkout is switched to live mode, every euro, dirham or dollar spent on marketing goes to waste. The checkout also shows the legal name "MISS RUBA ARABIC FOR PUBLIC RELATIONS MANAGEMENT", which buyers will not recognise. Please check this first, using the Stripe dashboard, and run one real low-value purchase end to end.</div>
+  <p class="lead">Miss Ruba Arabic already has the right ingredients: a clear "no alphabet, no grammar" promise, a <b>White Arabic</b> angle that answers real dialect confusion, native-voice audio, a bilingual site with Stripe checkout and free learning content, and prices well below private tutoring. What holds it back today is <b>readiness to sell, not the product idea</b>: test-mode checkout, pricing that differs from the intended offer, visible test content, thin social proof, no detectable conversion tracking, and no SEO basics.</p>
+
+  <div class="grid g4" style="margin:18px 0">
+    <div class="card kpi"><div class="label">Launch readiness</div><div class="value">Not ready</div><div class="note">Checkout in test mode; test items visible</div></div>
+    <div class="card kpi"><div class="label">Lead product</div><div class="value">E-book</div><div class="note">AED 55 one-off; easiest first "yes"</div></div>
+    <div class="card kpi"><div class="label">First audience</div><div class="value">UAE expats</div><div class="note">Customer-facing &amp; family-motivated</div></div>
+    <div class="card kpi"><div class="label">Priority channel</div><div class="value">Instagram</div><div class="note">Reels + small Meta ads, retargeting</div></div>
+  </div>
+
+  <h3>What to do, in order</h3>
+  <div class="grid g3">
+    <div class="card purple"><span class="tag t-red">Weeks 1–2</span><h4>Make the shop sellable</h4><ul class="clean"><li>Switch Stripe to live mode, set a public business name, test a real purchase.</li><li>Show the intended AED 55 price (or decide to keep AED 80) consistently everywhere.</li><li>Remove "test", "Test", "weqwe" items; fix typos and conflicting counts.</li><li>Install GA4 + Meta Pixel with purchase events.</li></ul></div>
+    <div class="card gold"><span class="tag t-amber">Weeks 3–8</span><h4>Prove one funnel</h4><ul class="clean"><li>4–5 Reels a week of Ruba teaching one phrase, ending in "the full audio is in the book".</li><li>One AED 15–20/day Meta conversion test to UAE, then retarget video viewers.</li><li>Collect 15–20 real, detailed reviews with photos or short videos.</li><li>Automated email: buyer → subscription offer.</li></ul></div>
+    <div class="card"><span class="tag t-green">Weeks 9–13</span><h4>Grow recurring revenue</h4><ul class="clean"><li>Build a 12+ video members' library before pushing the AED 30 plan.</li><li>Launch "E-book + first month" bundle.</li><li>Keep only what produces purchases; scale it carefully.</li><li>Test a small corporate pilot (one UAE employer).</li></ul></div>
+  </div>
+
+  <h3>Headline numbers (hypothetical, explained in Sections 11–12)</h3>
+  <div class="grid g4">
+    <div class="card kpi"><div class="label">Break-even on AED 1,000 ads</div><div class="value">≈ 20</div><div class="note">e-book sales a month at AED 55 (net ≈ AED 52)</div></div>
+    <div class="card kpi"><div class="label">or active subscribers</div><div class="value">≈ 36</div><div class="note">at AED 30 (net ≈ AED 28 after Stripe)</div></div>
+    <div class="card kpi"><div class="label">Moderate case · Month 12</div><div class="value" id="exMrr">–</div><div class="note">Monthly recurring revenue (model)</div></div>
+    <div class="card kpi"><div class="label">Recommended budget</div><div class="value">AED 950</div><div class="note">per month; AED 400 minimum option</div></div>
+  </div>
+  <p class="small muted" style="margin-top:10px">Everything labelled "model", "scenario" or "estimate" is a hypothetical planning figure, not actual business performance. No sales, traffic or revenue data from the business was available for this report.</p>
+</section>
+
+<!-- 2 BUSINESS OVERVIEW -->
+<section class="report" id="business-overview">
+  <div class="sec-head"><span class="sec-num">02</span><h2>Business Overview</h2></div>
+  <div class="grid g2">
+    <div>
+      <p><b>Mission.</b> Make spoken Arabic simple, practical, accessible and affordable for non-Arabic speakers worldwide.</p>
+      <p><b>Method.</b> Listen → repeat → memorise → speak. No alphabet, no writing, no heavy grammar. Phrases come with English meaning, English-letter transliteration and professional native-voice audio (not AI-generated).</p>
+      <p><b>Approach.</b> "White Arabic", a simplified spoken register designed to be understood across Arab countries instead of one local dialect.</p>
+      <p><b>Operating base.</b> UAE (terms page: "run from the UAE"; WhatsApp number +971).</p>
+    </div>
+    <div class="card soft">
+      <h4>What we verified on the website (14 Dec 2026)</h4>
+      <ul class="clean small">
+        <li>Bilingual site (English <code>/en</code>, Arabic <code>/ar</code>), built on Next.js.</li>
+        <li>Sections: Books, Videos, Learning corner, Free phrases, About, FAQ, Contact, Legal.</li>
+        <li>Checkout through Stripe (hosted); AED/USD price toggle on the library page.</li>
+        <li>E-book: 33-page PDF, "Yours forever in My Library", 14-day refund for faulty/misdescribed files.</li>
+        <li>Video plan: "Monthly AED 30 / month", sign-in required to subscribe.</li>
+        <li>Social links: Instagram, Facebook, YouTube, TikTok; WhatsApp contact.</li>
+        <li>Six on-site reviews (4.7 average).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 3 PRODUCT ANALYSIS -->
+<section class="report" id="product-analysis">
+  <div class="sec-head"><span class="sec-num">03</span><h2>Product Analysis</h2></div>
+  <div class="grid g2">
+    <div class="card persona">
+      <div class="rank">PRODUCT 1 · ONE-TIME</div>
+      <h3 style="margin-top:4px">Easy Arabic with Ruba (e-book)</h3>
+      <p><span class="tag t-gold">Intended: AED 55 promo</span> <span class="tag t-grey">Reference: AED 80</span> <span class="tag t-red">Site shows: AED 80</span></p>
+      <ul class="clean">
+        <li>33-page PDF, ready-made everyday phrases with English meaning + transliteration.</li>
+        <li>Professional native-voice audio; the page says it "includes 2 videos that show how to hear the audio".</li>
+        <li>≈ USD 15 at AED 55 (AED is pegged at 3.6725 per USD).</li>
+      </ul>
+      <h4>Strengths</h4><p>Low-risk entry price, instant delivery, clear "no reading required" promise, real-voice audio is a true differentiator against AI-voice products.</p>
+      <h4>Gaps</h4><p>How audio is accessed is unclear before purchase (links? QR? files?). Page says "All levels" while the promise is beginner-first. Number of phrases and audio minutes are not stated. Only one sample video.</p>
+    </div>
+    <div class="card persona" style="border-top-color:var(--gold)">
+      <div class="rank">PRODUCT 2 · RECURRING</div>
+      <h3 style="margin-top:4px">Monthly Video Subscription</h3>
+      <p><span class="tag t-gold">AED 30 / month</span> <span class="tag t-grey">≈ USD 8.17</span></p>
+      <ul class="clean">
+        <li>Promise: two new videos a week, eight a month, learn at your own pace.</li>
+        <li>Positioned against private lessons (one lesson typically costs more than a month of this plan).</li>
+      </ul>
+      <h4>Strengths</h4><p>Recurring revenue, low price, keeps Ruba in front of learners weekly, natural upsell from the e-book.</p>
+      <h4>Gaps</h4><p>On the live videos page we counted 5 items: 3 marked Free, 1 Members-only, and 1 titled "test" marked "Coming soon". The members' library is too small to justify a paid plan yet. Cancellation, billing and access terms are not published (the terms page only covers PDFs).</p>
+    </div>
+  </div>
+  <h3>Open questions to confirm (not assumed in this report)</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Topic</th><th>Question</th><th>Why it matters</th></tr></thead>
+    <tbody>
+      <tr><td>Video length &amp; structure</td><td>How long is each video, and is there a sequence (Level 1, 2…) or standalone topics?</td><td>Shapes the landing page promise and retention.</td></tr>
+      <tr><td>Access</td><td>Do subscribers keep access to past videos? Is access lost on cancellation?</td><td>Main driver of perceived value.</td></tr>
+      <tr><td>Cancellation</td><td>Self-serve cancel via Stripe customer portal? Any minimum term? Refunds?</td><td>Trust, consumer law, and chargeback risk.</td></tr>
+      <tr><td>E-book audio</td><td>How is audio delivered: embedded links, QR codes, separate MP3s? Works offline?</td><td>Biggest unanswered pre-purchase question.</td></tr>
+      <tr><td>Phrase count</td><td>How many phrases and situations, and how many audio minutes?</td><td>Concrete value statements convert better than "easy".</td></tr>
+      <tr><td>Price</td><td>Has AED 80 ever been charged? Is AED 55 time-limited?</td><td>Reference pricing must be genuine to stay credible and lawful.</td></tr>
+      <tr><td>Costs</td><td>Voice-artist, hosting, video-production and tool costs per month?</td><td>Needed to move from contribution to profit.</td></tr>
+      <tr><td>Data</td><td>Sales to date, email list size, social follower counts, site traffic?</td><td>Baselines for every KPI in Section 18.</td></tr>
+      <tr><td>VAT</td><td>Is the business VAT-registered in the UAE?</td><td>Affects net revenue per sale (5% if registered).</td></tr>
+      <tr><td>Team</td><td>Who besides Ruba can do editing, posting and support, and how many hours?</td><td>Sets a realistic content cadence.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 4 WEBSITE AUDIT -->
+<section class="report" id="website-audit">
+  <div class="sec-head"><span class="sec-num">04</span><h2>Website Audit</h2></div>
+  <p>We inspected all public pages on 14 Dec 2026 on desktop and on a 375-px mobile view: home, books, e-book page, videos, learning corner, free phrases, about, FAQ, contact, sign-in, legal pages and the Stripe checkout (viewed only, nothing purchased). The platform is modern, fast to render and mobile-friendly. <b>It does not need rebuilding</b>; it needs fixing and filling.</p>
+
+  <div class="grid g3">
+    <div class="card"><span class="tag t-green">Working well</span>
+      <ul class="clean small">
+        <li>Clean, warm visual identity; good mobile layout with sticky WhatsApp button.</li>
+        <li>Strong hero promise: "no reading or writing required".</li>
+        <li>Free phrases by situation, "word of the week", free sample: good lead magnets.</li>
+        <li>Bilingual EN/AR, AED/USD toggle, hosted Stripe checkout with currency choice and promo-code field.</li>
+        <li>Clear "who it's for / not for" block on the book page.</li>
+        <li>Plain-language refund and licence terms.</li>
+      </ul></div>
+    <div class="card"><span class="tag t-amber">Confusing</span>
+      <ul class="clean small">
+        <li>"Subscribe, it's free" (newsletter) vs. "Subscribe" (AED 30 plan): same word, two meanings.</li>
+        <li>"Sign in to subscribe": paid plan requires an account first.</li>
+        <li>Book page: "Includes 2 videos" vs. "Free videos 1".</li>
+        <li>"All levels" vs. the zero-knowledge beginner promise.</li>
+        <li>Free phrases page uses formal/MSA forms (e.g. <i>kayfa haaluka</i>, <i>ureedu</i>, <i>hal tatakallam</i>) while the brand sells spoken White Arabic (e.g. "shu").</li>
+        <li>The home page says "Try a free lesson" but leads to a sign-in wall.</li>
+      </ul></div>
+    <div class="card"><span class="tag t-red">Missing / harmful to trust</span>
+      <ul class="clean small">
+        <li><b>Checkout in Stripe sandbox (test) mode.</b></li>
+        <li>Visible test content: video "test", FAQ answer "Test", FAQ question "weqwe".</li>
+        <li>Reviews read like test entries (e.g. "qasd", "Good :)", "thanks :)").</li>
+        <li>No photo or video of Ruba on About, no credentials or years of experience stated.</li>
+        <li>No subscription terms (billing, cancellation, access).</li>
+        <li>No audio player sample on the book page.</li>
+        <li>Checkout shows an unfamiliar legal name.</li>
+      </ul></div>
+  </div>
+
+  <h3>Technical &amp; SEO checks</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Check</th><th>Finding (14 Dec 2026)</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Page titles</td><td>Home title is only "Miss Ruba Arabic"; inner pages "X · Miss Ruba Arabic"</td><td><span class="tag t-amber">Improve</span></td></tr>
+      <tr><td>Meta descriptions</td><td>Identical on every page: "Arabic, simplified &amp; interesting."</td><td><span class="tag t-red">Fix</span></td></tr>
+      <tr><td>robots.txt / sitemap.xml</td><td>Both return 404</td><td><span class="tag t-red">Fix</span></td></tr>
+      <tr><td>Open Graph / social previews</td><td>No og: tags on home page (links shared on WhatsApp/Instagram show no image)</td><td><span class="tag t-red">Fix</span></td></tr>
+      <tr><td>Structured data</td><td>No JSON-LD (Product, Review, Course, FAQ, Organization)</td><td><span class="tag t-amber">Add</span></td></tr>
+      <tr><td>Canonical &amp; hreflang</td><td>None detected for /en ↔ /ar</td><td><span class="tag t-amber">Add</span></td></tr>
+      <tr><td>Analytics / pixels</td><td>No third-party analytics or ad pixel scripts detected on the home page</td><td><span class="tag t-red">Add</span></td></tr>
+      <tr><td>Speed</td><td>Home page DOM ready ≈ 2.6 s, loaded ≈ 3.6 s in our test browser (single run, indicative only)</td><td><span class="tag t-green">OK</span></td></tr>
+      <tr><td>Image alt text</td><td>1 of 4 home images without alt text</td><td><span class="tag t-amber">Minor</span></td></tr>
+      <tr><td>Mobile</td><td>Responsive, menu collapses, CTA visible above the fold</td><td><span class="tag t-green">Good</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Prioritised website improvements</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>#</th><th>Improvement</th><th>Impact</th><th>Effort</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Switch Stripe to live mode; set public business name &amp; statement descriptor ("MISSRUBAARABIC"); test a real AED 1–5 purchase and refund.</td><td><span class="tag t-red">Critical</span></td><td>1–2 h</td></tr>
+      <tr><td>2</td><td>Show one consistent price. If the AED 55 promo is real: "AED 55 launch price (regular AED 80) until [date]".</td><td><span class="tag t-red">Critical</span></td><td>1 h</td></tr>
+      <tr><td>3</td><td>Delete/hide test video, test FAQ entries; fix typos ("he easiest", spacing before commas); reconcile "2 videos" vs "1".</td><td><span class="tag t-red">High</span></td><td>1 h</td></tr>
+      <tr><td>4</td><td>Install GA4, Meta Pixel (+ Conversions API if possible) and TikTok Pixel later; fire <code>Purchase</code> and <code>Subscribe</code> events with value.</td><td><span class="tag t-red">High</span></td><td>3–6 h</td></tr>
+      <tr><td>5</td><td>Add a 3-phrase audio player and a 30–45 s video of Ruba to the book page, above the fold on mobile.</td><td><span class="tag t-red">High</span></td><td>3 h</td></tr>
+      <tr><td>6</td><td>Replace test-like reviews with real buyer reviews (ask buyers by email/WhatsApp); add 2–3 short video testimonials.</td><td><span class="tag t-red">High</span></td><td>Ongoing</td></tr>
+      <tr><td>7</td><td>Create a dedicated subscription landing page (what's inside, sample lesson, schedule, price, cancel-anytime terms, FAQ); allow checkout first, account creation after.</td><td><span class="tag t-amber">High</span></td><td>1 day</td></tr>
+      <tr><td>8</td><td>Rename the free list "Get free lessons" and the paid plan "Join the video club"; fix "Try a free lesson" to open a playable lesson without sign-in.</td><td><span class="tag t-amber">Medium</span></td><td>2 h</td></tr>
+      <tr><td>9</td><td>Rewrite free phrases in spoken White Arabic to match the brand (or label them "formal").</td><td><span class="tag t-amber">Medium</span></td><td>3 h</td></tr>
+      <tr><td>10</td><td>About page: photo, short intro video, years teaching, who she has taught, why White Arabic.</td><td><span class="tag t-amber">Medium</span></td><td>2 h</td></tr>
+      <tr><td>11</td><td>SEO basics: unique titles/descriptions, sitemap, robots, OG image, JSON-LD (Product + AggregateRating only with genuine reviews, FAQPage, Organization), hreflang.</td><td><span class="tag t-amber">Medium</span></td><td>4–6 h</td></tr>
+      <tr><td>12</td><td>Publish subscription terms and a cancellation flow (Stripe customer portal).</td><td><span class="tag t-amber">Medium</span></td><td>2 h</td></tr>
+      <tr><td>13</td><td>Enable Apple Pay / Google Pay in Stripe; check that adaptive pricing shows AED to UAE visitors.</td><td><span class="tag t-grey">Quick win</span></td><td>30 min</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 5 MARKET RESEARCH -->
+<section class="report" id="market-research">
+  <div class="sec-head"><span class="sec-num">05</span><h2>Market Research</h2></div>
+  <div id="marketContent"></div>
+</section>
+
+<!-- 6 COMPETITORS -->
+<section class="report" id="competitors">
+  <div class="sec-head"><span class="sec-num">06</span><h2>Competitor Benchmarking</h2></div>
+  <p>We researched 17 brands on 14 Dec 2026 using their public pricing, product and FAQ pages, and classified them by type. <b>Direct</b> brands sell spoken or UAE-focused Arabic in a similar way. <b>Indirect</b> brands sell Arabic learning in another format. <b>Substitutes</b> are general apps learners choose instead. Prices are shown as displayed and may be promotional or vary by country. Social follower counts could not be verified, so none are quoted.</p>
+  <div class="callout purple"><b>Key gap in the market</b>The global self-study brands we checked teach MSA, Egyptian or Levantine Arabic. Talk In Arabic states it has no UAE/Gulf content. Emirati or Gulf spoken Arabic is mostly sold by UAE schools at ≈ AED 1,500–4,600, or by a few small sellers (AlRamsa at AED 735). A low-priced, beginner-first, no-script spoken product built around UAE daily life fits this gap well.</div>
+  <div class="grid g4" style="margin:10px 0 6px">
+    <div class="card kpi"><div class="label">Tutor (Preply avg.)</div><div class="value">≈ $10</div><div class="note">per lesson ≈ AED 37</div></div>
+    <div class="card kpi"><div class="label">ArabicPod101</div><div class="value">$4–23</div><div class="note">per month (24-month term)</div></div>
+    <div class="card kpi"><div class="label">UAE school group level</div><div class="value">AED 1,509+</div><div class="note">Eton online group, 22.5 h</div></div>
+    <div class="card kpi"><div class="label">Miss Ruba</div><div class="value">AED 30</div><div class="note">per month ≈ $8.2 · e-book AED 55</div></div>
+  </div>
+  <h3>Competitor comparison matrix</h3>
+  <input class="search no-print" id="compSearch" type="search" placeholder="Search competitors, prices, approaches…" aria-label="Search competitor table">
+  <div class="table-wrap"><table id="compTable">
+    <thead><tr><th>Brand</th><th>Type</th><th>Audience</th><th>Products &amp; price (public)</th><th>Approach &amp; format</th><th>Strengths</th><th>Weaknesses / gaps</th><th>Opportunity for Miss Ruba</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+
+  <h3>Benchmark scorecard (out of 100)</h3>
+  <details><summary>Scoring methodology</summary><div class="body">
+    <p>Each brand is rated 0–10 on nine criteria, then weighted: Brand positioning 10%, Website &amp; conversion 15%, Product portfolio 15%, Pricing &amp; affordability 10%, Social &amp; content 10%, SEO &amp; organic visibility 10%, Learning experience 10%, Acquisition strategy 10%, Subscription &amp; retention 10%. Score = Σ(rating × weight) × 10.</p>
+    <p>Ratings come from what can be observed on public websites, pricing pages and app-store listings, using the sources linked below. Where we could not observe a criterion directly (for example a competitor's paid-ad strategy or retention), we give a cautious mid-scale rating and flag it with "†". Scores show <b>relative position for a beginner who wants to speak Arabic</b>; they are not measures of company size or quality overall. Miss Ruba Arabic's website score reflects the test-mode checkout found on audit day.</p>
+  </div></details>
+  <div class="chart-box"><canvas id="scoreChart" aria-label="Competitor benchmark scores"></canvas></div>
+  <div class="chart-fallback">Chart unavailable offline; see the scorecard table below.</div>
+  <div class="table-wrap"><table id="scoreTable"><thead></thead><tbody></tbody></table></div>
+  <p class="small muted">† = not directly observable (e.g. social reach, ad strategy, retention); cautious estimate. Unscored: Busuu, Udemy, "Yallah Emirati Arabic", Kalimah, arabic.fi (too little comparable evidence).</p>
+  <div class="grid g3">
+    <div class="card"><span class="tag t-green">Miss Ruba's advantages</span><ul class="clean small"><li>Only no-script, transliteration-first spoken product with native audio at this price.</li><li>White Arabic: one register for multi-national Arab environments (UAE workplaces, mixed families).</li><li>Cheaper than any UAE school by 25× or more; one month of the plan costs less than one average tutor lesson.</li><li>Personal teacher, reachable on WhatsApp.</li></ul></div>
+    <div class="card"><span class="tag t-red">Gaps to close</span><ul class="clean small"><li>Website conversion (checkout, proof, samples): the main reason the score is lower.</li><li>Product depth: competitors have hundreds of lessons.</li><li>SEO and social visibility.</li><li>Retention mechanics (annual plan, progress, schedule).</li></ul></div>
+    <div class="card"><span class="tag t-purple">How to differentiate</span><ul class="clean small"><li>Don't compete on library size. Compete on "speak this today in the UAE".</li><li>Own situational content: taxi, work, clinic, in-laws.</li><li>Show the human: Ruba's face and voice in every touchpoint.</li><li>Price anchor: "less than one lesson" (with verified competitor prices).</li></ul></div>
+  </div>
+  <p class="small">Scores improve quickly with the Month-1 fixes. With live checkout, real reviews, tracking and SEO basics, the Website score would rise from 3 to about 7 and SEO from 2 to about 4. That adds roughly 8 points and puts Miss Ruba Arabic around 50/100, alongside the UAE schools, within one quarter.</p>
+</section>
+
+<!-- 7 POSITIONING -->
+<section class="report" id="positioning">
+  <div class="sec-head"><span class="sec-num">07</span><h2>Brand Positioning &amp; Unique Selling Proposition</h2></div>
+  <div class="callout purple"><b>Core brand message</b>Speak everyday Arabic from day one: real phrases, real native voice, written in English letters. No alphabet, no grammar, no dialect confusion.</div>
+  <h3>Positioning statement</h3>
+  <p>For English-speaking expats and newcomers in the UAE and Gulf who want to <i>talk</i> to the people around them, Miss Ruba Arabic is the spoken-Arabic teacher that gets you saying useful phrases in your first session. Unlike apps that teach formal Arabic or a single dialect, and unlike tutors that cost AED 100+ an hour, Ruba teaches White Arabic that people understand across the Arab world, using transliteration and a real native voice, for less than the price of one lesson.</p>
+  <h3>Alternative positioning angles to test in ads</h3>
+  <div class="grid g3">
+    <div class="card"><h4>"Arabic for real life in the UAE"</h4><p class="small">Situational: taxi, shop, work, neighbours. Most concrete; best for UAE targeting.</p></div>
+    <div class="card"><h4>"The no-alphabet Arabic method"</h4><p class="small">Removes the #1 fear. Best for international beginners who quit before.</p></div>
+    <div class="card"><h4>"One Arabic every Arab understands"</h4><p class="small">White Arabic vs dialect confusion. Best for people with Arab partners/colleagues from different countries.</p></div>
+  </div>
+  <h3>Tagline options</h3>
+  <ul class="clean">
+    <li><b>"Arabic you can say today."</b></li>
+    <li>"Listen. Repeat. Speak."</li>
+    <li>"Spoken Arabic, without the alphabet."</li>
+    <li>"One Arabic. Understood everywhere."</li>
+    <li>"Arabic, made simple &amp; interesting." (current; warm, but doesn't state the benefit)</li>
+  </ul>
+  <h3>Turning features into advantages</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Feature</th><th>Customer benefit</th><th>Proof to show</th></tr></thead>
+    <tbody>
+      <tr><td>Beginner-friendly</td><td>"I can do this even if I failed before."</td><td>First-lesson video; "from zero" testimonials</td></tr>
+      <tr><td>No reading/writing</td><td>Speak in days, not months.</td><td>Page excerpt showing English-letter phrases</td></tr>
+      <tr><td>Transliteration</td><td>Read it on your phone in the taxi queue.</td><td>Screenshot of a phrase card</td></tr>
+      <tr><td>Native voice recordings (not AI)</td><td>You copy real pronunciation, not robot audio.</td><td>Play 3 clips on the page; behind-the-scenes recording clip</td></tr>
+      <tr><td>White Arabic</td><td>Understood by colleagues from Egypt, Jordan, Saudi, UAE…</td><td>Video: Ruba says one phrase, and 2–3 Arabs of different nationalities reply</td></tr>
+      <tr><td>Affordable</td><td>Less than one private lesson.</td><td>Price comparison graphic (only with verified competitor prices)</td></tr>
+      <tr><td>Flexible videos</td><td>Learn in 5 minutes on your break.</td><td>Show video length once confirmed</td></tr>
+      <tr><td>Ruba's personal brand</td><td>A real teacher who answers on WhatsApp.</td><td>Face-to-camera content; reply to comments with video</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid g2">
+    <div class="card"><h4>Tone of voice</h4><p class="small">Warm, encouraging, practical, slightly playful. Short sentences. Always one phrase the viewer can use today. Avoid academic terms (MSA, morphology) except to reassure: "you don't need it". Never mock other dialects; White Arabic is a <i>bridge</i>.</p></div>
+    <div class="card"><h4>Trust-building strategy</h4><ul class="clean small"><li>Ruba on camera in every piece of content.</li><li>Real buyer reviews with first name, country and use case.</li><li>Clear refund + cancel-anytime terms near every buy button.</li><li>Recognisable merchant name at checkout.</li><li>"Recorded by a native voice artist (not AI)" badge.</li></ul></div>
+  </div>
+  <h3>Product-specific messages</h3>
+  <div class="grid g2">
+    <div class="card gold"><h4>E-book · AED 55</h4><p>"Your first 100 Arabic phrases (adjust to the real count) for shops, taxis, work and neighbours, in English letters with Ruba's real-voice audio. Start speaking tonight. AED 55, yours forever."</p></div>
+    <div class="card purple"><h4>Video club · AED 30/month</h4><p>"Two new 'say-it-today' lessons with Ruba every week. Less than one private lesson, for a whole month. Cancel anytime."</p></div>
+  </div>
+</section>
+
+<!-- 8 PERSONAS -->
+<section class="report" id="personas">
+  <div class="sec-head"><span class="sec-num">08</span><h2>Customer Personas</h2></div>
+  <p>Ranked by likely <b>purchase intent and reachability on a small budget</b>, not by audience size. Demographics are kept general where no data supports them.</p>
+  <div class="grid g2" id="personaGrid"></div>
+  <details><summary>Lower-priority segments (and why)</summary><div class="body">
+    <ul class="clean">
+      <li><b>Culture enthusiasts with no travel plans:</b> high interest, low urgency; they watch free content but rarely buy. Serve with organic content only.</li>
+      <li><b>Learners seeking Quranic or Modern Standard Arabic:</b> want reading and grammar, which is the opposite of the product. Use the "who it's not for" block to avoid refunds.</li>
+      <li><b>Heritage learners (children of Arab families abroad):</b> may want a specific family dialect. Possible later niche.</li>
+    </ul>
+  </div></details>
+</section>
+
+<!-- 9 MARKETING -->
+<section class="report" id="marketing">
+  <div class="sec-head"><span class="sec-num">09</span><h2>Marketing Strategy</h2></div>
+  <h3>Channel comparison</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Channel</th><th>Role</th><th>Fit for this business</th><th>Cadence</th><th>Priority</th></tr></thead>
+    <tbody>
+      <tr class="highlight"><td><b>Instagram (Reels + Stories)</b></td><td>Main acquisition + retargeting + DMs</td><td>Expat audience in UAE is very active; Reels reuse for ads; link stickers in Stories send traffic.</td><td>4–5 Reels/week, daily Stories</td><td><span class="tag t-red">1</span></td></tr>
+      <tr><td><b>Meta Ads (IG + FB)</b></td><td>Paid conversion tests, retargeting</td><td>Precise UAE geo + language targeting, purchase optimisation with Pixel.</td><td>1 campaign, 2–3 ad sets</td><td><span class="tag t-red">1</span></td></tr>
+      <tr><td><b>TikTok</b></td><td>Organic reach, cross-post of Reels</td><td>Strong for language "one phrase" content; buyers skew younger; paid not first.</td><td>Same videos, 4–5/week</td><td><span class="tag t-amber">2</span></td></tr>
+      <tr><td><b>YouTube Shorts + long videos</b></td><td>Search discovery, subscription samples</td><td>Shorts = repurposed Reels; 1 long lesson/month ranks in YouTube search for years.</td><td>Shorts 4/week, 1 long/month</td><td><span class="tag t-amber">2</span></td></tr>
+      <tr><td><b>Email + WhatsApp (opt-in)</b></td><td>Conversion and retention</td><td>Cheapest sales channel; buyers → subscribers.</td><td>Weekly email; WhatsApp broadcast ≤ 2/month</td><td><span class="tag t-red">1</span></td></tr>
+      <tr><td><b>Facebook (organic)</b></td><td>Groups and community</td><td>Expat groups in UAE (follow group rules, give value first).</td><td>2 posts/week</td><td><span class="tag t-grey">3</span></td></tr>
+      <tr><td><b>Google Search Ads</b></td><td>Capture high intent</td><td>Good intent but competitive terms; test only after site converts.</td><td>Month 3 test</td><td><span class="tag t-grey">3</span></td></tr>
+      <tr><td><b>LinkedIn</b></td><td>Corporate training leads</td><td>Useful for HR/L&amp;D managers at hospitals, hotels, retailers in UAE; organic posts + direct outreach, not ads.</td><td>2 posts/week + 10 outreach msgs</td><td><span class="tag t-grey">3 (from Month 3)</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Platform playbooks</h3>
+  <div class="grid g2">
+    <div class="card"><h4>Instagram</h4><ul class="clean small"><li>Format: 20–40 s Reels: hook (problem) → Ruba says phrase → on-screen transliteration → viewer repeats → CTA.</li><li>Pin 3 posts: "Start here", "What's in the book", "Real reviews".</li><li>Bio: "Speak Arabic without the alphabet 🇦🇪 · Book AED 55 ↓" + link to book page with UTM.</li><li>Comment-to-DM: "Comment SHU and I'll send you 5 free phrases" (collect emails).</li><li>Stories: polls ("Which means 'what'?"), link sticker every 2–3 days.</li></ul></div>
+    <div class="card"><h4>TikTok</h4><ul class="clean small"><li>Same videos, native text, trending audio under voice.</li><li>Series: "Arabic in 10 seconds", "Say this to your taxi driver".</li><li>Reply to comments with video (best engagement format).</li><li>Link in bio once eligible; otherwise "link in Instagram bio".</li></ul></div>
+    <div class="card"><h4>YouTube</h4><ul class="clean small"><li>Shorts: repurpose Reels.</li><li>Monthly long video (8–15 min): "50 Arabic phrases for life in Dubai" with chapters; this gets found via search.</li><li>Description: link to book + free phrases.</li><li>Members-only videos can be teased with 60-s previews.</li></ul></div>
+    <div class="card"><h4>Facebook &amp; LinkedIn</h4><ul class="clean small"><li>Facebook: share long videos into relevant expat/learning groups where allowed; run Meta ads from the Page.</li><li>LinkedIn: Ruba posts "Arabic for customer service" tips; offer a free 30-min lunch-and-learn to one company as a corporate pilot.</li></ul></div>
+  </div>
+
+  <h3>From viewer to buyer</h3>
+  <ol>
+    <li><b>Every video ends with one CTA</b>, rotating between: "free phrases" (lead), "book: full audio for every phrase" (sale), "video club" (only once library is ready).</li>
+    <li><b>Link in bio → book page</b> with UTM tags (<code>?utm_source=instagram&amp;utm_medium=bio</code>).</li>
+    <li><b>Lead magnet:</b> "25 phrases for life in the UAE" (PDF + audio) for an email address → 5-email sequence → book offer.</li>
+    <li><b>Retarget</b> people who watched 50%+ of a Reel or visited the book page but didn't buy.</li>
+  </ol>
+
+  <h3>40 content ideas</h3>
+  <input class="search no-print" id="ideaSearch" type="search" placeholder="Filter ideas by topic, audience or product…" aria-label="Filter content ideas">
+  <div class="table-wrap"><table id="ideaTable">
+    <thead><tr><th>#</th><th>Topic</th><th>Audience</th><th>Platform</th><th>Format</th><th>Hook</th><th>CTA</th><th>Product</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+
+  <h3>30-day content calendar</h3>
+  <p class="small muted">Assumes 5 production days a week, batch-recording 10 videos in one session every two weeks. "Day 1" is the first Monday after checkout goes live.</p>
+  <div class="table-wrap"><table id="calTable">
+    <thead><tr><th>Day</th><th>Instagram / TikTok / Shorts</th><th>Stories / Email</th><th>Goal</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+
+  <h3>Paid advertising strategy (under AED 1,000 a month)</h3>
+  <div class="callout"><b>Recommendation: start with one Meta (Instagram-first) Sales campaign in the UAE only.</b>Do not split a small budget across Meta, TikTok and Google. Do not run any ads until the live checkout and the purchase pixel are working.</div>
+  <div class="grid g2">
+    <div class="card">
+      <h4>Campaign set-up</h4>
+      <ul class="clean small">
+        <li><b>Objective:</b> Sales, optimised for Purchase. If fewer than ~10 purchases a week, optimise for "Initiate checkout" or landing-page views while the pixel learns.</li>
+        <li><b>Location:</b> UAE (Dubai, Abu Dhabi, Sharjah first). Language: English.</li>
+        <li><b>Audience:</b> Broad (age 23–55) + Advantage+ audience; let creative do the targeting. One test ad set with interests like "expatriate", "language learning".</li>
+        <li><b>Budget:</b> AED 15–20/day, 3–4 creatives, run 7 days before judging.</li>
+        <li><b>Retargeting (from Month 2):</b> AED 5/day to 50% video viewers, IG engagers and book-page visitors (30 days).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Creative testing</h4>
+      <ul class="clean small">
+        <li>Test hooks, not just images: "Stop learning the alphabet", "Say this to your taxi driver", "Your colleagues will smile when you say this".</li>
+        <li>Always Ruba face-to-camera, subtitles, transliteration on screen.</li>
+        <li>Kill ads with CTR &lt; 0.8% after ~1,500 impressions; keep winners, make variations.</li>
+        <li>Judge on <b>cost per purchase</b>, not likes.</li>
+      </ul>
+      <h4>What a small budget realistically buys</h4>
+      <p class="small">Third-party estimates put average Facebook-ads CPC in the UAE around USD 0.71 (≈ AED 2.6) <a href="https://www.superads.ai/facebook-ads-costs/cpc-cost-per-click/united-arab-emirates" target="_blank" rel="noopener">[Superads, modelled estimate]</a>. AED 500 ≈ 190 clicks. At a 2% page conversion that is ~4 e-book sales: <b>paid ads alone will not break even at first</b>. Organic content must do most of the reach; ads should amplify proven Reels and retarget warm viewers.</p>
+    </div>
+  </div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Channel</th><th>Verdict</th><th>When</th></tr></thead>
+    <tbody>
+      <tr><td>Meta / Instagram ads</td><td>Primary paid channel; best targeting and creative reuse.</td><td>Month 1 (after tracking) → ongoing</td></tr>
+      <tr><td>TikTok ads</td><td>Skip at this budget; minimums and learning phase eat the budget. Use TikTok organically.</td><td>Re-evaluate Month 6</td></tr>
+      <tr><td>Google Search</td><td>Small test on long-tail ("learn spoken arabic dubai", "arabic phrases for expats") once page converts ≥ 2%.</td><td>Month 3, AED 150 test</td></tr>
+      <tr><td>Retargeting</td><td>Highest-ROI use of small budgets.</td><td>From Month 2</td></tr>
+      <tr><td>Conversion tracking</td><td>GA4 + Meta Pixel + Conversions API; UTM on every link; Stripe as source of truth for revenue.</td><td>Week 1</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 10 FUNNEL -->
+<section class="report" id="funnel">
+  <div class="sec-head"><span class="sec-num">10</span><h2>Sales Funnel &amp; Conversion Optimisation</h2></div>
+  <div class="grid g2">
+    <div>
+      <h3 style="margin-top:0">E-book funnel</h3>
+      <div class="funnel" id="ebookFunnel"></div>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Subscription funnel</h3>
+      <div class="funnel" id="subFunnel"></div>
+    </div>
+  </div>
+  <p class="small muted">Stage percentages are illustrative planning benchmarks, not measurements. Replace them with GA4 data after 30 days.</p>
+
+  <h3>Recommended e-book landing page structure (mobile order)</h3>
+  <ol>
+    <li><b>Headline:</b> "Speak everyday Arabic without learning the alphabet." Sub: "Real phrases in English letters + native-voice audio. AED 55, instant download."</li>
+    <li><b>30-s video of Ruba</b> + "Buy now · AED 55" button + Apple Pay note.</li>
+    <li><b>Hear it:</b> 3 audio phrase players (greeting, taxi, shop).</li>
+    <li><b>Look inside:</b> 4 page images + table of contents.</li>
+    <li><b>What you get:</b> X phrases · Y situations · Z minutes of audio · how audio works.</li>
+    <li><b>Reviews</b> with names, countries, use cases.</li>
+    <li><b>Who it's for / not for.</b></li>
+    <li><b>Guarantee &amp; FAQ:</b> refund terms, devices, audio access.</li>
+    <li><b>Repeat CTA</b> + "Questions? WhatsApp Ruba".</li>
+  </ol>
+
+  <div class="grid g2">
+    <div class="card"><h4>CTA wording to test</h4><ul class="clean small"><li>"Start speaking Arabic · AED 55"</li><li>"Get the book + audio · AED 55"</li><li>"Join the video club · AED 30/month"</li><li>"Watch a free lesson" (no sign-in)</li><li>"Send me 25 free phrases"</li></ul></div>
+    <div class="card"><h4>Promotions</h4><ul class="clean small"><li>Launch price with a real end date.</li><li>Ramadan / Eid / National Day (2 Dec) themed phrase packs.</li><li>"New in the UAE" bundle in September (relocation season; verify with your own data).</li><li>Avoid permanent "sale" banners that erode trust.</li></ul></div>
+    <div class="card"><h4>Upsell &amp; cross-sell</h4><ul class="clean small"><li>Thank-you page: "Continue with Ruba: first month of the video club for AED 15" (one-time offer, test).</li><li>Bundle: book + first month = AED 75 (save AED 10).</li><li>Subscribers who don't own the book: 20% off book code in month 2.</li></ul></div>
+    <div class="card"><h4>Email automation (free tier tool)</h4><ul class="clean small"><li><b>Lead:</b> 5 emails over 10 days: phrases → story → method → reviews → offer.</li><li><b>Buyer:</b> day 0 access + how-to-audio; day 3 "how's it going?"; day 7 review request; day 10 video-club offer.</li><li><b>Subscriber:</b> weekly "new lessons" email; day 25 "this month you learned…" recap before renewal.</li></ul></div>
+    <div class="card"><h4>WhatsApp (with consent)</h4><ul class="clean small"><li>Opt-in checkbox at checkout and on lead form only.</li><li>Use WhatsApp Business: quick replies, catalogue with the book, labels for buyers.</li><li>Broadcast max 2/month: a phrase + voice note from Ruba; never cold messaging.</li></ul></div>
+    <div class="card"><h4>Abandoned checkout &amp; referrals</h4><ul class="clean small"><li>Stripe Checkout can collect email and supports recovery emails for expired sessions; enable it (verify settings in your account).</li><li>Referral: "Give AED 10, get AED 10": a coupon code per buyer once there are 50+ buyers.</li><li>Testimonial ask: reply with a 15-s voice note saying a phrase → feature on Stories (with permission).</li></ul></div>
+  </div>
+</section>
+
+<!-- 11 PRICING -->
+<section class="report" id="pricing">
+  <div class="sec-head"><span class="sec-num">11</span><h2>Pricing &amp; Revenue Growth</h2></div>
+  <div class="grid g3">
+    <div class="card"><h4>E-book at AED 55</h4><p class="small"><b>Verdict: keep as the active price.</b> ≈ USD 15 sits in the normal impulse range for niche e-books and is easy to justify against one tutor lesson. AED 80 (≈ USD 22) for a 33-page PDF is harder to sell to cold traffic unless the audio and phrase count are shown clearly. Use AED 80 as the reference only if it is genuinely charged at some point.</p></div>
+    <div class="card"><h4>Subscription at AED 30</h4><p class="small"><b>Verdict: right price, wrong timing.</b> ≈ USD 8/month is below most app subscriptions (see Section 6) and far below tutors. The risk is not price but value: with one members-only video visible today, early subscribers would likely cancel. Build 12+ videos first.</p></div>
+    <div class="card"><h4>Payment costs</h4><p class="small">Stripe UAE list price: 2.9% + AED 1 per domestic card, +1% for international cards, +1% for currency conversion <a href="https://stripe.com/ae/pricing" target="_blank" rel="noopener">[Stripe]</a>. Net ≈ AED 52.4 per AED 55 book and ≈ AED 28.1 per AED 30 month (domestic). The fixed AED 1 fee makes very low prices (AED 10–15) inefficient.</p></div>
+  </div>
+  <h3>Revenue-per-customer logic</h3>
+  <p>A book buyer who joins the club and stays the model's average 6 months is worth ≈ AED 52 + 6 × 28 ≈ <b>AED 220 net</b>, four times a book-only customer. This is why the plan pushes the e-book first (cheap to acquire) and turns buyers into subscribers (where the lifetime value sits).</p>
+  <h3>Future product opportunities</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Opportunity</th><th>Revenue potential</th><th>Development effort</th><th>Operating cost</th><th>Time to launch</th><th>Priority</th></tr></thead>
+    <tbody>
+      <tr><td>Book + first month bundle</td><td>Medium</td><td>Very low</td><td>None</td><td>1 day</td><td><span class="tag t-red">Now</span></td></tr>
+      <tr><td>Situational phrase packs (taxi, work, hospital, family) AED 19–29</td><td>Medium</td><td>Low–Medium</td><td>Voice artist per pack</td><td>3–6 weeks</td><td><span class="tag t-red">Q1</span></td></tr>
+      <tr><td>Arabic for UAE residents (expanded book)</td><td>Medium–High</td><td>Medium</td><td>Voice artist</td><td>2–3 months</td><td><span class="tag t-amber">Q2</span></td></tr>
+      <tr><td>Arabic for customer service staff (B2B licence)</td><td>High</td><td>Medium</td><td>Low</td><td>2–3 months</td><td><span class="tag t-amber">Q2 pilot</span></td></tr>
+      <tr><td>Live group sessions (monthly, 6–10 people, Zoom)</td><td>Medium</td><td>Low</td><td>Ruba's time</td><td>2 weeks</td><td><span class="tag t-amber">Q2 test</span></td></tr>
+      <tr><td>Structured beginner video course (one-off, AED 149–199)</td><td>High</td><td>High</td><td>Low once built</td><td>3–4 months</td><td><span class="tag t-grey">Q3, if subs retain</span></td></tr>
+      <tr><td>Annual club plan (e.g. AED 300 = 2 months free)</td><td>Medium</td><td>Very low</td><td>None</td><td>1 day</td><td><span class="tag t-grey">After 3 months of steady uploads</span></td></tr>
+      <tr><td>One-to-one lessons (premium, limited slots)</td><td>Low–Medium</td><td>Low</td><td>Ruba's time (doesn't scale)</td><td>1 week</td><td><span class="tag t-grey">Optional</span></td></tr>
+      <tr><td>Corporate in-person training</td><td>High per deal</td><td>Medium</td><td>Ruba's time</td><td>Sales cycle 1–3 months</td><td><span class="tag t-grey">After pilot</span></td></tr>
+      <tr><td>Advanced video course</td><td>Low (small audience)</td><td>High</td><td>Low</td><td>6+ months</td><td><span class="tag t-grey">Wait</span></td></tr>
+      <tr><td>Mobile app / custom LMS</td><td>Unproven</td><td>Very high</td><td>High</td><td>6–12 months</td><td><span class="tag t-grey">Avoid</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 12 FORECAST -->
+<section class="report" id="forecast">
+  <div class="sec-head"><span class="sec-num">12</span><h2>Financial Model &amp; Business Forecast</h2></div>
+  <div class="callout red"><b>Hypothetical model, not actual performance.</b>No sales or traffic data was available. Use this to plan and to set targets, then replace assumptions with real Stripe and GA4 numbers each month.</div>
+  <h3>Assumptions</h3>
+  <div class="table-wrap"><table id="assumpTable">
+    <thead><tr><th>Assumption</th><th class="num">Conservative</th><th class="num">Moderate</th><th class="num">Ambitious</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="small muted">Prices: e-book AED 55, club AED 30. Payment fees: Stripe 2.9% + AED 1, plus 1% on an assumed 30% share of international cards. VAT not deducted (confirm registration). Subscriptions start being sold in Month 3, once a 12-video library exists. "Gross contribution" = revenue − payment fees − marketing spend; it excludes Ruba's time, voice-artist and production costs, which were not provided, so it is <b>not profit</b>.</p>
+
+  <div class="grid g2">
+    <div class="card"><h4>Total monthly revenue by scenario</h4><div class="chart-box sm"><canvas id="revChart"></canvas></div><div class="chart-fallback">Chart unavailable; see table below.</div></div>
+    <div class="card"><h4>Active subscribers &amp; MRR (moderate)</h4><div class="chart-box sm"><canvas id="subChart"></canvas></div><div class="chart-fallback">Chart unavailable; see table below.</div></div>
+  </div>
+  <div class="no-print" style="margin:12px 0"><b>Show monthly table: </b>
+    <button class="btn btn-outline" data-scn="conservative">Conservative</button>
+    <button class="btn btn-outline" data-scn="moderate">Moderate</button>
+    <button class="btn btn-outline" data-scn="ambitious">Ambitious</button>
+  </div>
+  <div class="table-wrap"><table id="modelTable"><thead><tr><th>Month</th><th class="num">E-book sales</th><th class="num">New subs</th><th class="num">Churned</th><th class="num">Active subs</th><th class="num">E-book rev. (one-time)</th><th class="num">MRR (recurring)</th><th class="num">Total revenue</th><th class="num">Fees</th><th class="num">Marketing</th><th class="num">Gross contribution</th><th class="num">Blended CAC</th></tr></thead><tbody></tbody></table></div>
+  <div class="grid g3" id="scnSummary"></div>
+
+  <h3>Revenue at different volumes</h3>
+  <div class="grid g2">
+    <div class="table-wrap"><table>
+      <thead><tr><th>E-book sales / month</th><th class="num">Revenue @ AED 55</th><th class="num">Net after Stripe*</th><th class="num">vs AED 80 price</th></tr></thead>
+      <tbody id="ebookScale"></tbody>
+    </table></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Active subscribers</th><th class="num">MRR @ AED 30</th><th class="num">Net MRR*</th><th class="num">Annual run-rate</th></tr></thead>
+      <tbody id="subScale"></tbody>
+    </table></div>
+  </div>
+  <p class="small muted">*Net uses 2.9% + AED 1 plus 1% on 30% of transactions (international cards). Revenue = money charged; profit = revenue minus all costs (fees, marketing, production, tools, time); cash flow = timing of money in and out (Stripe payouts arrive days after the sale, ad spend is charged up front). One-time revenue (books) must be re-earned each month; recurring revenue (MRR) carries forward minus churn.</p>
+
+  <h3>Break-even (marketing spend only)</h3>
+  <div class="grid g3">
+    <div class="card kpi"><div class="label">Recommended budget AED 950</div><div class="value">19 books</div><div class="note">or 34 active subscribers per month</div></div>
+    <div class="card kpi"><div class="label">Minimum budget AED 400</div><div class="value">8 books</div><div class="note">or 15 active subscribers per month</div></div>
+    <div class="card kpi"><div class="label">Max affordable CAC (book only)</div><div class="value">≈ AED 52</div><div class="note">≈ AED 220 if a buyer subscribes for 6 months</div></div>
+  </div>
+</section>
+
+<!-- 13 BUDGET -->
+<section class="report" id="budget">
+  <div class="sec-head"><span class="sec-num">13</span><h2>Monthly Marketing Budget</h2></div>
+  <div class="grid g2">
+    <div class="card"><h4>Recommended: AED 950 / month</h4><div class="chart-box sm"><canvas id="budgetChart"></canvas></div><div class="chart-fallback">Chart unavailable; see table.</div></div>
+    <div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Line</th><th class="num">AED</th><th>Purpose / output</th></tr></thead>
+        <tbody id="budgetTable"></tbody>
+        <tfoot><tr><th>Total</th><th class="num" id="budgetTotal"></th><th>Stays under AED 1,000</th></tr></tfoot>
+      </table></div>
+    </div>
+  </div>
+  <div class="grid g3">
+    <div class="card"><h4>Minimum alternative: AED 400</h4><ul class="clean small"><li>Meta ads (retargeting + 1 test): AED 300</li><li>Editing app / design tool: AED 60</li><li>Reserve (review incentives / boosts): AED 40</li><li>Editing done in-house; email &amp; analytics on free tiers.</li></ul></div>
+    <div class="card"><h4>Do in-house</h4><ul class="clean small"><li>On-camera teaching and scripts (Ruba's voice <i>is</i> the brand).</li><li>Comment &amp; DM replies, WhatsApp.</li><li>Weekly KPI review.</li><li>Website text edits.</li></ul></div>
+    <div class="card"><h4>Outsource (per task, no retainers)</h4><ul class="clean small"><li>Reel editing (batch of 8–10).</li><li>One-off technical setup: pixel, CAPI, schema, sitemap.</li><li>Occasional thumbnail/design batch.</li><li>Avoid agencies, paid SEO tools, and course platforms with monthly fees.</li></ul></div>
+  </div>
+  <p class="small muted">Tool prices change; confirm current pricing before subscribing. Free tiers recommended: GA4, Google Search Console, Microsoft Clarity (session recordings), Meta Business Suite, an email tool's free plan (e.g. MailerLite or Brevo; check current free-plan limits).</p>
+</section>
+
+<!-- 14 SEO -->
+<section class="report" id="seo">
+  <div class="sec-head"><span class="sec-num">14</span><h2>SEO &amp; Organic Growth</h2></div>
+  <div class="callout"><b>About search volumes</b>We could not verify keyword volumes with a keyword tool for this report, so we show <b>intent and priority</b> rather than volume numbers. Before writing, check each term in Google Keyword Planner (free with a Google Ads account) or Search Console, and in Google autocomplete for UAE results.</div>
+  <h3>How SEO turns into sales</h3>
+  <p>Searchers for "Arabic phrases for taxi" or "learn Arabic without alphabet" already have the problem the book solves. A helpful article with an embedded audio phrase and a "full audio in the book" CTA keeps selling for years with no ad spend. With almost no competition from small creators on very specific situational phrases ("how to say 'stop here' in Arabic Dubai"), long-tail pages are the realistic way in; head terms like "learn Arabic" are dominated by large platforms.</p>
+  <h3>30 keyword opportunities</h3>
+  <input class="search no-print" id="kwSearch" type="search" placeholder="Filter keywords…" aria-label="Filter keywords">
+  <div class="table-wrap"><table id="kwTable"><thead><tr><th>#</th><th>Keyword</th><th>Intent</th><th>Target page</th><th>Priority</th></tr></thead><tbody></tbody></table></div>
+  <div class="grid g2">
+    <div><h3>20 blog article topics</h3><ol id="blogList" class="small"></ol></div>
+    <div><h3>10 landing page opportunities</h3><ol id="lpList" class="small"></ol></div>
+  </div>
+</section>
+
+<!-- 15 ROADMAP -->
+<section class="report" id="roadmap">
+  <div class="sec-head"><span class="sec-num">15</span><h2>90-Day Implementation Roadmap</h2></div>
+  <div class="timeline">
+    <div class="phase"><h4>Month 1 · Foundation</h4><p class="small">Live checkout, price, clean-up, tracking, book page, content bank, lead magnet, email flows.</p></div>
+    <div class="phase"><h4>Month 2 · Acquisition</h4><p class="small">Daily content, first Meta ads, retargeting, reviews, members' library, weekly analysis.</p></div>
+    <div class="phase"><h4>Month 3 · Optimise &amp; expand</h4><p class="small">Scale winners, launch the club properly, bundle, Google test, corporate pilot, 6-month plan.</p></div>
+  </div>
+  <p class="small muted">Roles: <b>Ruba</b> (teacher/face), <b>Ops</b> (owner or assistant handling site, ads, email), <b>Freelancer</b> (per-task editor/developer). Costs are extra to the monthly budget only where stated.</p>
+  <div id="roadmapTables"></div>
+
+  <h3>Priority task checklist</h3>
+  <p class="small muted no-print">Ticks are saved in this browser.</p>
+  <div class="progress"><div id="checkProg"></div></div>
+  <div id="checklist"></div>
+</section>
+
+<!-- 16 SIX MONTH -->
+<section class="report" id="six-month">
+  <div class="sec-head"><span class="sec-num">16</span><h2>Six-Month Growth Strategy (Months 4–6)</h2></div>
+  <div class="grid g2">
+    <div class="card"><h4>Build first, once there is evidence</h4><ul class="clean small"><li><b>Situational phrase packs</b> (2 packs): only if book buyers ask for more or the related Reels perform best.</li><li><b>Annual club plan</b> after 3 consecutive months of 8 uploads and churn under ~10%.</li><li><b>Monthly live group session</b> (AED 50–75 per seat, or included for annual members); test demand with a waitlist first.</li><li><b>Corporate pilot to paid package</b>: one UAE employer (hotel, clinic, retail) with licences for staff.</li></ul></div>
+    <div class="card"><h4>Channels</h4><ul class="clean small"><li>Add Google Search if month-3 test CPA ≤ AED 50.</li><li>Micro-creator collaborations (UAE expat lifestyle accounts) paid in product or small fees, tracked by coupon code.</li><li>Affiliate programme: 20–30% commission for teachers/creators via coupon codes (Stripe promotion codes; a simple spreadsheet is enough at first).</li><li>Arabic-language site version for Arabic speakers buying gifts for staff/spouses (secondary).</li></ul></div>
+  </div>
+  <h3>Wait until there is demand</h3>
+  <ul class="clean"><li>Mobile app, custom LMS, advanced course, paid TikTok, markets outside UAE for paid ads, and anything needing a monthly platform fee over AED 100.</li></ul>
+</section>
+
+<!-- 17 TWELVE MONTH -->
+<section class="report" id="twelve-month">
+  <div class="sec-head"><span class="sec-num">17</span><h2>Twelve-Month Growth Strategy (Months 7–12)</h2></div>
+  <p>Goal: move from "a teacher with two products" to <b>the recognised name for spoken White Arabic for expats</b>, with recurring revenue making up most of income.</p>
+  <div class="grid g3">
+    <div class="card purple"><h4>Product ladder</h4><p class="small">Free phrases → AED 55 book → AED 30 club → (evidence-based) AED 149–199 structured course → live groups → corporate licences.</p></div>
+    <div class="card gold"><h4>Subscription tiers</h4><p class="small">Only if retention supports it: <b>Club</b> AED 30 (videos); <b>Club Plus</b> AED 60–80 (videos + monthly live Q&amp;A + practice sheets). Keep it to two tiers.</p></div>
+    <div class="card"><h4>Markets</h4><p class="small">Year 1 paid focus: UAE. Organic content naturally reaches Saudi, Qatar, UK, US. Expand paid to Saudi/Qatar after UAE CPA is stable; UK/US with Google Search for "Gulf/Arabic for moving to Dubai" intent.</p></div>
+    <div class="card"><h4>Partnerships</h4><p class="small">Relocation companies, real-estate agents, recruitment agencies, international schools (parents), hotel/clinic HR teams: "Welcome to the UAE" Arabic pack as a gift.</p></div>
+    <div class="card"><h4>Corporate</h4><p class="small">Package: video licence per employee + 2 live sessions + certificate. Price per head per quarter; validate with 2–3 pilots.</p></div>
+    <div class="card"><h4>Referral &amp; affiliates</h4><p class="small">Built into Stripe coupons; reward subscribers with a free month per referral who stays 2 months.</p></div>
+  </div>
+  <div class="callout purple"><b>Decision gates</b>Build the structured course only if ≥ 150 active subscribers or ≥ 40% of book buyers click "notify me". Start paid expansion outside UAE only when UAE blended CAC ≤ AED 45 for 2 months. Hire help when Ruba spends &gt; 15 h/week on non-teaching tasks.</div>
+</section>
+
+<!-- 18 KPI -->
+<section class="report" id="kpis">
+  <div class="sec-head"><span class="sec-num">18</span><h2>Performance Dashboard &amp; KPIs</h2></div>
+  <p>Review monthly in one sheet. <span class="tag t-purple">Leading</span> indicators predict sales; <span class="tag t-gold">Result</span> metrics are actual business outcomes. Targets shown are <b>moderate-scenario Month-3 targets</b>, not current values.</p>
+  <div class="grid g4" id="kpiTiles"></div>
+  <div class="table-wrap" style="margin-top:16px"><table id="kpiTable"><thead><tr><th>KPI</th><th>Type</th><th>Meaning</th><th>How to measure</th><th>Month-3 target</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<!-- 19 SWOT -->
+<section class="report" id="swot">
+  <div class="sec-head"><span class="sec-num">19</span><h2>SWOT Analysis &amp; Business Risks</h2></div>
+  <div class="swot">
+    <div class="q s"><h4>Strengths</h4><ul class="clean small"><li>Clear no-alphabet, speaking-first promise.</li><li>Native professional voice audio (not AI).</li><li>White Arabic answers real dialect confusion.</li><li>Personal teacher brand with WhatsApp access.</li><li>Low prices; bilingual, modern, mobile-friendly site.</li><li>UAE base = local relevance and AED pricing.</li></ul></div>
+    <div class="q w"><h4>Weaknesses</h4><ul class="clean small"><li>Checkout in test mode at audit time.</li><li>Price shown ≠ intended offer.</li><li>Test content and test-like reviews visible.</li><li>Thin members' library vs. "8 videos/month" promise.</li><li>No tracking, SEO basics or subscription terms.</li><li>Small team; content depends on one person.</li></ul></div>
+    <div class="q o"><h4>Opportunities</h4><ul class="clean small"><li>Very large expat population in the UAE and GCC.</li><li>Situational, UAE-specific content is underserved by global apps.</li><li>Corporate demand for customer-facing Arabic.</li><li>Long-tail SEO and YouTube search.</li><li>Bundles and phrase packs at near-zero marginal cost.</li><li>Partnerships with relocation/HR businesses.</li></ul></div>
+    <div class="q t"><h4>Threats</h4><ul class="clean small"><li>Free apps (Duolingo) and cheap tutors set price expectations.</li><li>Large brands with big content libraries.</li><li>Rising ad costs; low budget.</li><li>Learners who expect a specific dialect (Emirati/Egyptian).</li><li>Piracy of PDFs.</li><li>Burnout of a solo creator.</li></ul></div>
+  </div>
+  <h3>Risk register</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Risk</th><th>Likelihood</th><th>Impact</th><th>Mitigation</th></tr></thead>
+    <tbody>
+      <tr><td>Low conversion</td><td><span class="tag t-red">High</span></td><td>High</td><td>Audio samples, Ruba video, real reviews, Apple Pay, one clear price; watch Clarity recordings; A/B headline monthly.</td></tr>
+      <tr><td>High ad costs</td><td><span class="tag t-amber">Medium</span></td><td>High</td><td>Organic-first; ads only boost proven Reels; retargeting; hard stop if CPA &gt; AED 80 for 2 weeks.</td></tr>
+      <tr><td>Subscription cancellations</td><td><span class="tag t-amber">Medium</span></td><td>High</td><td>Pre-built library, fixed release days, monthly recap email, annual plan, "pause" option instead of cancel.</td></tr>
+      <tr><td>Content production delays</td><td><span class="tag t-amber">Medium</span></td><td>Medium</td><td>Batch-record 2 weeks ahead; keep 4 spare videos; simple format.</td></tr>
+      <tr><td>Competitor price pressure</td><td><span class="tag t-amber">Medium</span></td><td>Medium</td><td>Compete on specificity (UAE situations, White Arabic, Ruba), not on lowest price.</td></tr>
+      <tr><td>International payment issues</td><td><span class="tag t-grey">Low–Med</span></td><td>Medium</td><td>Stripe adaptive pricing, wallets; show USD; test cards from UK/US/IN.</td></tr>
+      <tr><td>Trust issues</td><td><span class="tag t-red">High (today)</span></td><td>High</td><td>Remove test items, real reviews, clear business name, terms, About page with face and credentials.</td></tr>
+      <tr><td>Insufficient differentiation</td><td><span class="tag t-amber">Medium</span></td><td>High</td><td>Lead every message with "no alphabet + native voice + White Arabic + UAE life".</td></tr>
+      <tr><td>Refunds/chargebacks from wrong-fit buyers</td><td><span class="tag t-grey">Low</span></td><td>Medium</td><td>Keep "who it's not for"; explain audio access before purchase.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 20 RECOMMENDATIONS -->
+<section class="report" id="recommendations">
+  <div class="sec-head"><span class="sec-num">20</span><h2>Final Strategic Recommendations</h2></div>
+  <div id="qaList"></div>
+  <h3>The five most important actions to take immediately</h3>
+  <div class="top5">
+    <div class="item"><div><b>Make checkout live and trustworthy.</b> Switch Stripe from sandbox to live, set the public business name, enable Apple/Google Pay, and complete one real purchase and refund.</div></div>
+    <div class="item"><div><b>Fix the offer and clean the site.</b> Show AED 55 consistently (with a genuine reference price and end date), remove all test content, reconcile video counts and fix typos.</div></div>
+    <div class="item"><div><b>Install tracking.</b> GA4, Meta Pixel with Purchase/Subscribe events, UTM links everywhere, and a monthly KPI sheet fed from Stripe.</div></div>
+    <div class="item"><div><b>Upgrade the book page into a sales page.</b> Ruba video, 3 audio samples, "what you get" in numbers, real reviews, and how audio works.</div></div>
+    <div class="item"><div><b>Start the content engine.</b> Batch-record 10 "phrase of the day" Reels with one CTA, post 4–5 a week on Instagram (cross-post to TikTok/Shorts), and launch the free "25 UAE phrases" lead magnet with a 5-email sequence.</div></div>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section class="report" id="sources">
+  <div class="sec-head"><span class="sec-num">★</span><h2>Sources, Evidence &amp; Open Questions</h2></div>
+  <div class="grid g2">
+    <div><h3 style="margin-top:0">Verified facts vs. estimates</h3>
+      <ul class="clean small">
+        <li><span class="tag t-green">Verified</span> Website observations (14 Dec 2026), Stripe list pricing, competitor prices where linked.</li>
+        <li><span class="tag t-amber">Estimate</span> Ad cost benchmarks, population shares from secondary sources, all funnel percentages.</li>
+        <li><span class="tag t-red">Hypothetical</span> All forecasts, CAC, targets.</li>
+        <li><span class="tag t-grey">Not publicly verified</span> Marked as such in tables.</li>
+      </ul>
+    </div>
+    <div><h3 style="margin-top:0">Main open questions</h3>
+      <ul class="clean small"><li>Is the Stripe sandbox intentional (e.g. pre-launch)?</li><li>Video length, cadence achieved so far, access after cancelling.</li><li>Phrase count and audio delivery format.</li><li>Real sales, traffic, follower and email baselines.</li><li>Production costs and VAT status.</li></ul>
+    </div>
+  </div>
+  <h3>Source links</h3>
+  <ol class="source-list" id="sourceList"></ol>
+</section>
+
+<footer>
+  Prepared December 2026 for Miss Ruba Arabic. Website observations reflect the public site on 14 December 2026. Competitor details can change; re-check prices before using them in advertising. Forecasts are planning scenarios, not predictions of actual results.
+</footer>
+</div>
+</main>
+</div>
+
+<script>
+/* ============ DATA ============ */
+const COMPETITORS = [
+ {name:"Miss Ruba Arabic",short:"Miss Ruba Arabic",url:"https://missrubaarabic.com/en",type:"Subject",audience:"Non-Arabic speakers, beginners; UAE-based",price:"E-book shown at AED 80 (intended AED 55); video plan AED 30/month",approach:"Spoken White Arabic; transliteration + native audio; no script required. PDF + short videos",strengths:"No-alphabet promise, real voice, White Arabic, low price, personal teacher",weak:"Test-mode checkout, small library, few reviews, no SEO/tracking",opp:"-",scores:[7,3,3,9,3,2,6,3,3],flags:[4]},
+ {name:"ArabicPod101",url:"https://www.arabicpod101.com/pricing",type:"Indirect",audience:"Global self-learners",price:"Basic $4/mo, Premium $10/mo, Premium PLUS $23/mo (USD, monthly rate on 24-month term); free account + 7-day trial; 60-day money-back",approach:"Mostly MSA plus Egyptian & Moroccan series; audio/video lessons, transcripts, apps",strengths:"Huge library, low long-term price, tutor tier, strong SEO",weak:"Dialect mixing confuses beginners (third-party reviews); no Gulf/Emirati",opp:"One clear spoken Arabic + UAE situations vs. their dialect sprawl",scores:[7,8,8,8,6,8,6,8,8],flags:[4,7]},
+ {name:"Pimsleur Arabic",short:"Pimsleur",url:"https://www.pimsleur.com/pricing",type:"Indirect",audience:"Commuters, audio-first learners",price:"\"Starting at only $150\" (period not stated); tier prices not publicly verified; 30-day refund",approach:"Audio-first 30-min lessons; Egyptian, Eastern/Levantine, MSA",strengths:"Proven speaking method, brand trust, offline/car mode",weak:"Expensive; no Gulf; slow pace",opp:"Same 'listen & repeat' logic at a fraction of the price, with UAE content",scores:[8,8,6,4,6,7,8,7,7],flags:[4,7]},
+ {name:"Duolingo Arabic",short:"Duolingo",url:"https://blog.duolingo.com/what-makes-arabic-hard-and-why-that-shouldnt-stop-you-from-learning-it/",type:"Substitute",audience:"Mass-market beginners",price:"Course free; Super/Max price not publicly verified for UAE",approach:"MSA; gamified app; teaches the alphabet gradually",strengths:"Free, habit-forming, massive brand",weak:"Alphabet-first and MSA; limited real conversation (third-party reviews)",opp:"Target 'Duolingo quitters' who want to speak, not read",scores:[9,9,6,10,9,9,5,9,9],flags:[4,7]},
+ {name:"Preply (Arabic tutors)",short:"Preply",url:"https://preply.com/en/online/arabic-tutors",type:"Indirect",audience:"Learners wanting 1:1 lessons",price:"8,680 Arabic tutors listed; $3–$40+/lesson; FAQ average ≈ $10/lesson (USD)",approach:"Live 1:1 video tutoring; Egyptian, Moroccan, Lebanese, Fusha filters; no Gulf filter",strengths:"Choice, flexibility, personalisation",weak:"Variable quality; recurring per-lesson cost; no Emirati path",opp:"\"A month of lessons for less than one tutor session\"",scores:[8,8,7,7,7,9,7,9,7],flags:[4,7]},
+ {name:"italki (Arabic tutors)",short:"italki",url:"https://www.italki.com/en/teachers/arabic",type:"Indirect",audience:"Learners wanting 1:1 lessons",price:"398 tutors shown; FAQ $5–$50/hr; trials $5–$20 (USD)",approach:"Live tutoring; no dialect filter",strengths:"Flexible, global",weak:"Small Arabic supply; unstructured",opp:"Structured beginner path + optional live sessions later",scores:[7,7,6,7,6,8,7,7,6],flags:[4,7]},
+ {name:"Eton Institute (UAE)",short:"Eton Institute",url:"https://etoninstitute.com/courses/language-courses/arabic",type:"Direct (UAE)",audience:"UAE expats, corporates, children",price:"Group in-class AED 1,890/level; group online AED 1,509.38/level (22.5 h); private AED 4,607.78 for 20 h (incl. VAT)",approach:"MSA, Emirati, Egyptian, Levantine; CEFR levels; classes",strengths:"Local credibility, Emirati, corporate contracts",weak:"Costly, fixed schedules, slow progress",opp:"Self-paced, AED 55 entry for those not ready for AED 1,500+",scores:[8,6,8,3,5,6,7,6,5],flags:[4,7,8]},
+ {name:"Berlitz UAE",short:"Berlitz UAE",url:"https://www.berlitz.com/en-ae/language-schools/dubai/arabic",type:"Direct (UAE)",audience:"Expats, children, corporates",price:"Not publicly verified",approach:"In-person/online; Levantine, Egyptian, Gulf, Emirati (per search snippet)",strengths:"Global brand, Emirati offered",weak:"Premium pricing; opaque",opp:"Transparent low price, instant start",scores:[8,6,7,3,5,7,7,6,5],flags:[4,7,8]},
+ {name:"Arabic Language Centre (Dubai)",short:"Arabic Language Centre",url:"https://arabiclanguagecentre.com",type:"Direct (UAE)",audience:"Adults, children, corporates",price:"Not publicly verified (consultation)",approach:"Face-to-face and online; own method; since 1980",strengths:"Heritage, corporate clients",weak:"Opaque pricing",opp:"Digital, self-serve entry product",scores:[6,5,6,3,4,5,6,5,4],flags:[4,7,8]},
+ {name:"Talk In Arabic",url:"https://talkinarabic.com/pricing",type:"Direct (spoken)",audience:"Spoken-dialect learners",price:"1 dialect $97/yr; 1 dialect lifetime $197; all dialects lifetime $397 (USD); 30-day refund",approach:"8 dialects incl. Saudi; native videos; Arabic script. FAQ: no UAE/Gulf content",strengths:"Authentic spoken material",weak:"Needs script; no UAE content",opp:"UAE-relevant, no-script spoken Arabic",scores:[7,7,7,6,5,7,7,6,7],flags:[4,7]},
+ {name:"Mango Languages",short:"Mango",url:"https://mangolanguages.com/pricing",type:"Indirect",audience:"Individuals, libraries, schools",price:"$13.99/mo or $10/mo billed annually (USD)",approach:"Egyptian, Iraqi, Levantine, MSA app",strengths:"Dialect breadth, culture notes",weak:"No Gulf",opp:"Human teacher + UAE situations",scores:[6,7,7,7,4,6,6,6,7],flags:[4,7]},
+ {name:"Rosetta Stone",url:"https://www.rosettastone.com/buy/",type:"Substitute",audience:"Mass market",price:"All-languages $19.99/mo or $159/yr (USD)",approach:"Immersion app; Arabic variety not publicly verified",strengths:"Brand, polished app",weak:"Little explanation; no Gulf",opp:"Explain in English, transliteration",scores:[8,8,5,7,6,8,5,8,8],flags:[4,7]},
+ {name:"Lingualism",url:"https://lingualism.com/shop/",type:"Direct (e-books)",audience:"Self-learners, readers",price:"e.g. Egyptian Arabic e-book $14; interactive $18 (USD)",approach:"E-books + audio + Anki; Egyptian & MSA",strengths:"Cheap, well-produced books",weak:"No Gulf; book-only",opp:"Same price band; Ruba adds video + teacher",scores:[6,6,6,9,4,6,6,5,3],flags:[4,7]},
+ {name:"AlRamsa (Emirati course)",short:"AlRamsa",url:"https://nas.com/alramsa/courses/premuim-package",type:"Direct (UAE)",audience:"UAE expats",price:"AED 735 one-time (lifetime access)",approach:"Emirati; 25+ video lessons, audio, dialogues",strengths:"Closest direct competitor; Emirati",weak:"Small, higher price, no live practice",opp:"Lower entry price; pan-Arab White Arabic",scores:[6,4,5,4,4,3,7,4,3],flags:[4,7,8]},
+ {name:"Busuu",url:"https://www.busuu.com/learn-arabic-online",type:"Substitute",audience:"Mass market",price:"Arabic starts free; Premium price not publicly verified",approach:"App, A1–B2, alphabet & travel courses",strengths:"Community feedback, CEFR",weak:"Not dialect-specific",opp:"-"},
+ {name:"Udemy: Gulf Arabic courses",url:"https://www.udemy.com/course/speak-gulf-arabic-like-natives/",type:"Indirect",audience:"Self-paced buyers",price:"Reported $29.99 list (search result; not publicly verified)",approach:"Mixed Gulf video course (intermediate)",strengths:"Cheap, frequent discounts",weak:"Fragmented quality",opp:"Beginner-first, brand you can follow",},
+ {name:"\"Yallah Emirati Arabic\" (e-book, 2024)",url:"https://www.perlego.com/",type:"Direct (e-book)",audience:"Expats",price:"≈ $4.50 (search snippet; not publicly verified)",approach:"Emirati; 34 units incl. grammar",strengths:"Cheap, expat-positioned",weak:"Static; audio not verified",opp:"Native-voice audio + video support"},
+ {name:"ArabicFi / arabic.fi",url:"https://arabic.fi/articles/about",type:"Not a competitor",audience:"Hobby MSA learners",price:"No pricing shown",approach:"Free MSA site: letters, poems, sentences",strengths:"Visual letter breakdowns",weak:"Not commercial; no spoken dialect",opp:"No commercial 'ArabicFi' product was found"}
+];
+const MARKET = {html:`
+<div class="grid g4" style="margin-bottom:16px">
+ <div class="card kpi"><div class="label">UAE population (est.)</div><div class="value">11.57M</div><div class="note">Oct 2026, secondary source (GMI). Estimate.</div></div>
+ <div class="card kpi"><div class="label">Expat share (est.)</div><div class="value">≈ 88.5%</div><div class="note">≈ 10.2M non-Emiratis (GMI). Estimate.</div></div>
+ <div class="card kpi"><div class="label">Online language learning</div><div class="value">$25.5B</div><div class="note">Global, 2025; forecast $54.8B by 2030 (Grand View Research)</div></div>
+ <div class="card kpi"><div class="label">Forecast growth</div><div class="value">16.6%</div><div class="note">CAGR 2025–2030, same publisher. Estimate.</div></div>
+</div>
+<p class="small muted">Market-size figures are third-party estimates and differ between publishers. No official UAE nationality split from the Federal Competitiveness and Statistics Centre was found. No verified market size exists for spoken Arabic specifically, so none is given here.</p>
+<h3>What the evidence says about demand</h3>
+<ul class="clean">
+ <li><b>A very large English-speaking expat base lives in an Arabic-speaking country.</b> Top UAE nationalities are India (≈ 38%), Pakistan (≈ 17%), Bangladesh (≈ 7%) and the Philippines (≈ 7%) (GMI estimate). Many work in customer-facing jobs where a few Arabic phrases are useful.</li>
+ <li><b>The known barriers match the product's promise.</b> Gulf News describes three: English dominance, few chances to practise, and the gap between school Arabic (MSA) and spoken dialect. "No alphabet, spoken only, understood everywhere" answers the last one directly.</li>
+ <li><b>Arabic is not a top mass-market app language.</b> Duolingo's 2025 and 2026 reports do not list Arabic among the top 10 languages studied. Demand is <i>niche and intent-driven</i> (work, family, relocation), which suits targeted content better than broad awareness.</li>
+ <li><b>Gulf/Emirati spoken content is under-served online.</b> Of the global self-study brands checked, ArabicPod101, Pimsleur, Mango, Duolingo, Talk In Arabic and Lingualism focus on MSA, Egyptian or Levantine. Talk In Arabic's FAQ says it has no UAE/Gulf content. UAE schools that do offer Emirati charge ≈ AED 1,500–4,600 per level or package.</li>
+ <li><b>Subscriptions are the norm for self-study apps</b> (ArabicPod101, Mango, Rosetta Stone), usually discounted for annual or multi-year terms. Tutor marketplaces charge per lesson, often around USD 10.</li>
+</ul>
+<h3>Why people learn spoken Arabic (from evidence and reasonable inference)</h3>
+<div class="grid g3">
+ <div class="card soft"><h4>Work</h4><p class="small">Serving customers and patients, rapport with colleagues. Cited as the main reason by language schools (anecdotal, not a survey).</p></div>
+ <div class="card soft"><h4>Family &amp; relationships</h4><p class="small">Partners and in-laws who speak Arabic, often from different countries (which is where White Arabic helps).</p></div>
+ <div class="card soft"><h4>Integration &amp; respect</h4><p class="small">Living in the UAE/GCC, showing respect for local culture, travel and daily errands.</p></div>
+</div>
+<h3>Target market attractiveness (qualitative assessment)</h3>
+<div class="table-wrap"><table>
+ <thead><tr><th>Market</th><th>Need to speak daily</th><th>Reachability on &lt; AED 1k</th><th>Payment ease</th><th>Competition</th><th>Priority</th></tr></thead>
+ <tbody>
+  <tr class="highlight"><td><b>UAE</b></td><td>High</td><td>High (local, AED, Ruba based here)</td><td>High</td><td>Schools are expensive; few low-cost spoken options</td><td><span class="tag t-red">1</span></td></tr>
+  <tr><td>Saudi Arabia</td><td>High, and growing expat workforce</td><td>Medium</td><td>High</td><td>Medium</td><td><span class="tag t-amber">2 (organic first)</span></td></tr>
+  <tr><td>Qatar, Kuwait, Bahrain, Oman</td><td>High</td><td>Medium (small audiences)</td><td>High</td><td>Low–medium</td><td><span class="tag t-amber">2 (organic)</span></td></tr>
+  <tr><td>United Kingdom</td><td>Medium (family, travel, pre-move)</td><td>Low–medium</td><td>High</td><td>High (global apps)</td><td><span class="tag t-grey">3</span></td></tr>
+  <tr><td>United States, Canada</td><td>Medium (heritage, family, interest)</td><td>Low</td><td>High</td><td>High</td><td><span class="tag t-grey">3</span></td></tr>
+  <tr><td>India, Pakistan, Philippines (pre-move)</td><td>Medium–high before relocating to the Gulf</td><td>Medium (low CPMs)</td><td>Medium (lower card spend; show USD)</td><td>Low</td><td><span class="tag t-grey">Test later</span></td></tr>
+ </tbody>
+</table></div>
+<p class="small muted">Ratings are judgement based on the evidence above, not measured data.</p>`};
+const EXTRA_SOURCES = [
+ ["ArabicPod101 pricing","https://www.arabicpod101.com/pricing"],
+ ["Pimsleur pricing","https://www.pimsleur.com/pricing"],
+ ["Duolingo blog: what makes Arabic hard","https://blog.duolingo.com/what-makes-arabic-hard-and-why-that-shouldnt-stop-you-from-learning-it/"],
+ ["Duolingo 2026 Year in Review","https://blog.duolingo.com/2026-year-in-review/"],
+ ["Duolingo 2025 Language Report","https://blog.duolingo.com/2025-duolingo-language-report/"],
+ ["Preply: Arabic tutors","https://preply.com/en/online/arabic-tutors"],
+ ["italki: Arabic teachers","https://www.italki.com/en/teachers/arabic"],
+ ["Eton Institute: Arabic courses","https://etoninstitute.com/courses/language-courses/arabic"],
+ ["Berlitz Dubai: Arabic","https://www.berlitz.com/en-ae/language-schools/dubai/arabic"],
+ ["Arabic Language Centre, Dubai","https://arabiclanguagecentre.com"],
+ ["Talk In Arabic pricing","https://talkinarabic.com/pricing"],
+ ["Talk In Arabic FAQ (no UAE content)","https://talkinarabic.com/faq"],
+ ["Mango Languages pricing","https://mangolanguages.com/pricing"],
+ ["Rosetta Stone buy page","https://www.rosettastone.com/buy/"],
+ ["Lingualism shop","https://lingualism.com/shop/"],
+ ["AlRamsa Emirati course","https://nas.com/alramsa/courses/premuim-package"],
+ ["Busuu: learn Arabic","https://www.busuu.com/learn-arabic-online"],
+ ["Udemy: Speak Gulf Arabic like Natives (search result)","https://www.udemy.com/course/speak-gulf-arabic-like-natives/"],
+ ["arabic.fi (about)","https://arabic.fi/articles/about"],
+ ["Kalimah Center","https://kalimah-center.com"],
+ ["Grand View Research: online language learning market","https://www.grandviewresearch.com/industry-analysis/online-language-learning-market-report"],
+ ["Gulf News: why non-Arab expats don't pick up Arabic (2018)","https://gulfnews.com/uae/why-non-arab-expats-dont-pick-up-arabic-1.60837061"]
+];
+
+const PERSONAS = [
+ {rank:1,name:"The customer-facing UAE expat",loc:"Dubai, Abu Dhabi, Sharjah",who:"Employees in hospitality, healthcare, retail, real estate, drivers and service roles who speak English at work.",mot:"Serve Arabic-speaking customers and patients, be friendlier, stand out at work.",prob:"No time for classes; formal Arabic courses feel useless for real conversations.",goal:"20–50 workplace phrases: greetings, numbers, directions, polite requests.",buy:"Price-sensitive, mobile-first, buys impulsively under ~AED 60 when shown immediate usefulness.",plat:"Instagram, TikTok, Facebook, WhatsApp",prod:"E-book first → club",msg:"\"Say these 5 phrases at work tomorrow and watch your customers smile.\""},
+ {rank:2,name:"The family-connected learner",loc:"UAE/GCC + UK, US, Canada",who:"Partners, spouses and in-laws of Arabic speakers, often with relatives from different Arab countries.",mot:"Talk with in-laws and children; belong at family gatherings.",prob:"Partner's family speaks different dialects; apps teach formal Arabic nobody uses at home.",goal:"Everyday family and home conversation, warmth and respect phrases.",buy:"High emotional motivation, willing to subscribe for steady progress.",plat:"Instagram, YouTube, Facebook",prod:"Club (with e-book as starter)",msg:"\"One Arabic your whole family understands, whether they're from Cairo, Amman or Dubai.\""},
+ {rank:3,name:"The expat professional / manager",loc:"UAE, Saudi Arabia, Qatar",who:"Office-based professionals and managers working with Arab colleagues and clients.",mot:"Build rapport, show respect, small talk in meetings.",prob:"Busy, travels, has tried apps and quit.",goal:"Courtesy, small talk, numbers, business etiquette phrases.",buy:"Less price-sensitive; values quality, short lessons; may expense it; door to corporate deals.",plat:"LinkedIn, Instagram, YouTube",prod:"Club; corporate package",msg:"\"Five minutes a day to open every meeting in Arabic.\""},
+ {rank:4,name:"The new arrival / pre-mover",loc:"Moving to UAE/GCC from UK, India, Pakistan, Philippines, Europe, etc.",who:"People with a job offer or recent arrival (first 6 months).",mot:"Feel confident on day one: taxi, shops, neighbours, landlord.",prob:"Overwhelmed by the move; doesn't know which Arabic to learn.",goal:"Survival phrases for the first weeks.",buy:"Searches Google and YouTube \"moving to Dubai\"; buys one-off guides.",plat:"YouTube, Google, Instagram, Facebook expat groups",prod:"E-book",msg:"\"Arrive in Dubai already speaking the Arabic you'll need in week one.\""},
+ {rank:5,name:"The returning beginner who quit before",loc:"Global (UK, US, Canada, Europe, GCC)",who:"People who started Arabic (app or class) and stopped at the alphabet or grammar.",mot:"Finally speak; quick wins.",prob:"Alphabet and grammar felt like a wall.",goal:"Speaking confidence without reading.",buy:"Responds to \"method\" messaging; cautious, needs proof and samples.",plat:"TikTok, YouTube, Instagram",prod:"E-book → club",msg:"\"Skip the alphabet. Start speaking. Come back to reading later if you want.\""}
+];
+
+const IDEAS = [
+ ["Five Arabic phrases every UAE resident should know","UAE expats","IG/TikTok/Shorts","Reel","\"Living in the UAE and still can't say these 5?\"","Full audio in the book","E-book"],
+ ["Learn Arabic without learning the alphabet","Quit-before beginners","TikTok/IG","Talking head","\"You don't need the Arabic alphabet to speak Arabic.\"","Get the book","E-book"],
+ ["How to greet someone in Arabic (and reply)","All beginners","IG/Shorts","Reel + duet","\"Never freeze after 'As-salaamu alaykum' again.\"","Free phrases page","Lead"],
+ ["Arabic for the taxi","UAE expats, new arrivals","IG/TikTok","Skit in car","\"Say this and your driver will stop exactly where you want.\"","Book: taxi chapter","E-book"],
+ ["Shopping: how to ask the price","UAE expats","IG/TikTok","Reel at a shop","\"Bargain in Arabic in 3 words.\"","Book","E-book"],
+ ["Restaurant phrases","Travellers, expats","IG/Shorts","Reel at café","\"Order your karak in Arabic.\"","Book","E-book"],
+ ["Arabic phrases for the workplace","Customer-facing staff","IG/LinkedIn","Carousel + Reel","\"Your Arabic customers will love this.\"","Book","E-book"],
+ ["Common pronunciation mistakes (ح vs ه)","All beginners","TikTok/Shorts","Close-up mouth demo","\"You're saying 'thank you' wrong.\"","Club for weekly practice","Club"],
+ ["English vs Arabic expressions","Culture lovers","IG/TikTok","Split screen","\"In English we say… in Arabic we say…\"","Follow + free phrases","Lead"],
+ ["Listen-and-repeat: 60-second drill","All beginners","Shorts/TikTok","Audio-led with captions","\"Repeat after me. 60 seconds. Go.\"","Book has 100s of these","E-book"],
+ ["Ruba teaches one phrase: 'Shu?'","All beginners","IG/TikTok","Talking head","\"The most useful Arabic word: 'shu'.\"","Word of the week email","Lead"],
+ ["Behind the scenes: recording the book audio","Sceptical buyers","IG Stories/Reel","BTS","\"No AI. Real voice. Here's how we recorded it.\"","Hear samples on book page","E-book"],
+ ["What you get for AED 55","Warm audience","IG/FB","Product walkthrough","\"Here's everything inside the AED 55 book.\"","Buy now","E-book"],
+ ["What you get for AED 30 a month","Warm audience","IG/YouTube","Screen + face","\"Less than one private lesson for a whole month.\"","Join the club","Club"],
+ ["What is White Arabic?","Family-connected, professionals","YouTube/IG","Explainer","\"Egyptian, Gulf or Levantine? Learn the one they all understand.\"","Book","E-book"],
+ ["One phrase, three nationalities reply","Family-connected","IG/TikTok","Street-style / friends","\"Will a Saudi, an Egyptian and a Jordanian understand this?\"","Book","E-book"],
+ ["Arabic numbers for paying and prices","UAE expats","TikTok/IG","Reel","\"Never mishear a price again.\"","Book","E-book"],
+ ["Polite phrases: please, sorry, thank you","All","IG/Shorts","Reel","\"The 3 words that make Arabs smile.\"","Free phrases","Lead"],
+ ["Arabic at the doctor / pharmacy","UAE expats, healthcare staff","IG/YouTube","Role play","\"Explain 'I have a headache' in Arabic.\"","Club lesson","Club"],
+ ["Talking to your neighbour / building guard","UAE residents","IG/TikTok","Skit","\"Small talk with your building guard.\"","Book","E-book"],
+ ["Arabic for in-laws: compliments for food","Family-connected","IG/FB","Reel","\"Say this at your mother-in-law's table.\"","Club","Club"],
+ ["Ramadan phrases (Ramadan Kareem, replies)","UAE expats","IG/TikTok/FB","Seasonal Reel","\"What to say (and reply) in Ramadan.\"","Ramadan phrase pack / book","E-book"],
+ ["Eid greetings","All","IG/TikTok","Seasonal","\"Eid Mubarak, and what to say back.\"","Book","E-book"],
+ ["UAE National Day phrases","UAE residents","IG/TikTok","Seasonal","\"Celebrate 2 December in Arabic.\"","Book","E-book"],
+ ["Mistakes expats make in Arabic","UAE expats","TikTok/IG","List Reel","\"Stop saying this to Emiratis.\"","Club","Club"],
+ ["Arabic words you already know (English borrowings)","Beginners","TikTok/Shorts","Fun list","\"You already speak 10 Arabic words.\"","Free phrases","Lead"],
+ ["Day 1 vs Day 30 learner transformation","Beginners","IG/YouTube","Customer story","\"30 days with the book: before and after.\"","Book","E-book"],
+ ["Customer review voice notes","Warm audience","IG Stories","UGC","\"Listen to what Maria can say now.\"","Book","E-book"],
+ ["Quiz: guess the meaning","All","IG Stories/TikTok","Interactive poll","\"3 seconds: what does 'yalla' mean?\"","Follow","Lead"],
+ ["How to use the book's audio (tutorial)","Buyers, considering","YouTube/IG","Screen recording","\"Here's exactly how the audio works.\"","Buy now","E-book"],
+ ["Arabic for customer service: 10 lines","HR, supervisors","LinkedIn/YouTube","Long post/video","\"Train your team's first 10 Arabic lines.\"","Corporate enquiry","Corporate"],
+ ["Arabic for drivers and delivery riders","Service workers","TikTok/FB","Reel","\"Deliver in Arabic: 5 lines.\"","Book","E-book"],
+ ["Directions: left, right, straight","New arrivals","IG/TikTok","On-street","\"Give directions in Arabic.\"","Book","E-book"],
+ ["Arabic for the salon / barber","UAE residents","IG/TikTok","Skit","\"Tell your barber 'a little shorter'.\"","Club","Club"],
+ ["5-minute lesson preview from the club","Warm audience","YouTube/IG","Lesson clip","\"Here's a lesson from this week's club.\"","Join club","Club"],
+ ["Myth: Arabic is too hard","Quit-before beginners","TikTok/YouTube","Talking head","\"Arabic isn't hard. Starting with grammar is.\"","Book","E-book"],
+ ["Weekly 'word of the week' series","All","IG/TikTok/Email","Series","\"Word of the week: …\"","Email signup","Lead"],
+ ["Learn Arabic with your kids","Parents in UAE","IG/FB","Family Reel","\"5 Arabic phrases to learn with your kids.\"","Book","E-book"],
+ ["Answering comments with video","Engaged followers","TikTok/IG","Reply video","\"@user asked how to say…\"","Free phrases","Lead"],
+ ["Ruba's story: why I teach White Arabic","All","IG/YouTube","Personal story","\"Why I stopped teaching Arabic the hard way.\"","About page / Book","Brand"]
+];
+
+const KEYWORDS = [
+ ["learn spoken arabic","Commercial/info","Home / book page","High"],["learn arabic without alphabet","Commercial","Book page","High"],["arabic phrases for expats","Informational","Blog + UAE landing","High"],["arabic phrases for uae","Informational","UAE landing","High"],["basic arabic phrases for dubai","Informational","Blog","High"],["learn arabic in dubai online","Commercial","Club landing","High"],["conversational arabic for beginners","Commercial","Book page","High"],["spoken arabic for beginners pdf","Transactional","Book page","High"],["arabic transliteration phrases","Informational","Free phrases","High"],["everyday arabic phrases","Informational","Free phrases","High"],
+ ["arabic for beginners online","Commercial","Club landing","Medium"],["spoken arabic lessons online","Commercial","Club landing","Medium"],["learn arabic with audio","Commercial","Book page","Medium"],["white arabic","Informational","Blog: What is White Arabic","High"],["which arabic dialect should i learn","Informational","Blog","High"],["arabic phrases for taxi","Informational","Blog","Medium"],["arabic phrases for shopping","Informational","Blog","Medium"],["arabic phrases for restaurant","Informational","Blog","Medium"],["arabic greetings and responses","Informational","Blog","Medium"],["how to say thank you in arabic","Informational","Blog","Medium"],
+ ["arabic for work","Commercial","Workplace landing","Medium"],["arabic for customer service","Commercial/B2B","Corporate landing","Medium"],["arabic course for employees uae","B2B","Corporate landing","Medium"],["arabic lessons cheap","Commercial","Club landing","Medium"],["arabic e-book for beginners","Transactional","Book page","Medium"],["learn arabic for marriage / in-laws","Informational","Blog + family landing","Low"],["ramadan phrases in arabic","Seasonal","Blog","Medium (seasonal)"],["eid greetings in arabic","Seasonal","Blog","Medium (seasonal)"],["arabic for moving to dubai","Informational","New arrivals landing","Medium"],["learn arabic fast for travel","Commercial","Travel landing","Low"]
+];
+
+const BLOGS = ["50 Arabic phrases every UAE resident should know (with audio)","Can you learn Arabic without the alphabet? Yes, here's how","What is White Arabic and why is it the easiest to start with?","Which Arabic dialect should I learn? A guide for expats","Arabic phrases for taxis in Dubai and Abu Dhabi","How to shop and bargain in Arabic","Arabic phrases for restaurants and cafés","Arabic greetings and how to reply (with audio)","15 Arabic phrases for the workplace","Arabic for nurses and healthcare staff in the UAE","Arabic phrases for meeting your in-laws","Ramadan in the UAE: phrases and etiquette for non-Muslims","Eid greetings in Arabic and how to answer","Arabic numbers for prices, phones and addresses","10 Arabic words you already know","Common Arabic pronunciation mistakes and how to fix them","How to learn Arabic in 10 minutes a day","Arabic for new arrivals: your first week in the UAE","Arabic small talk: weather, family, weekend","Private tutor vs app vs video club: what's best for spoken Arabic?"];
+const LPS = ["Spoken Arabic for UAE residents","Arabic without the alphabet","Video club (subscription) landing page","Arabic for the workplace","Arabic for customer service teams (corporate)","Arabic for healthcare staff","Arabic for families & in-laws","Arabic for new arrivals in Dubai","Arabic phrases by situation (hub page)","Ramadan & Eid phrase pack (seasonal)"];
+
+const BUDGET = [
+ ["Meta ads: conversion test","450","1 Sales campaign, UAE, 3–4 Reel creatives (≈ AED 15/day for 30 days)"],
+ ["Meta ads: retargeting","150","Video viewers, IG engagers, book-page visitors (from Month 2; Month 1 → add to test)"],
+ ["Freelance video editing","200","Edit 8–10 batch-recorded Reels (captions, transliteration)"],
+ ["Design / editing tools","60","Editing app or design tool subscription (check current price)"],
+ ["Review & UGC incentives","40","Small thank-you (e.g. free phrase pack) for video testimonials"],
+ ["Testing reserve","50","Google Search test in Month 3 or a micro-creator collaboration"]
+];
+
+const ROADMAP = {
+ "Month 1 · Foundation":[
+  ["Switch Stripe to live, set public name & statement descriptor, enable wallets, real test purchase","Critical","Ops","1 day","AED 0","Site can take real payments","First live order completed","Stripe account verification"],
+  ["Decide and display one price (AED 55 with honest reference/end date)","Critical","Owner + Ops","1 h","AED 0","Clear offer","Price consistent on all pages","None"],
+  ["Remove test content; fix typos and video-count conflicts","High","Ops","2 h","AED 0","Trustworthy site","0 test items","None"],
+  ["Install GA4, Meta Pixel (+CAPI), Clarity; UTM convention; KPI sheet","High","Freelancer/Ops","1–2 days","AED 150–300 one-off*","Measurable funnel","Purchase events firing","Live checkout"],
+  ["Upgrade book page (video, 3 audio samples, numbers, how audio works)","High","Ruba + Ops","3 days","AED 0","Higher page conversion","Book page CVR baseline","Video recorded"],
+  ["Request reviews from all past buyers; replace test-like reviews","High","Ruba","1 week","AED 0","Social proof","10+ genuine reviews","Buyer email list"],
+  ["SEO basics: titles, descriptions, sitemap, robots, OG, schema","Medium","Freelancer","1 day","incl. above","Indexable, shareable pages","Pages indexed in Search Console","None"],
+  ["Create lead magnet (25 UAE phrases + audio) and 5-email sequence","High","Ruba + Ops","1 week","AED 0 (free tier)","Email list growth","100 subscribers","Email tool"],
+  ["Batch-record 20 Reels; set content calendar","High","Ruba","2 sessions","Editing AED 200","4–5 posts/week","Reach, saves, link clicks","Scripts"],
+  ["Write subscription terms; enable Stripe customer portal","Medium","Ops","2 h","AED 0","Ready for club launch","Terms published","None"]
+ ],
+ "Month 2 · Customer Acquisition":[
+  ["Launch Meta Sales campaign (UAE), 3–4 creatives","High","Ops","Ongoing","AED 450","First paid purchases","Cost per purchase","Pixel + 1 week of data"],
+  ["Build retargeting audiences and launch retargeting ad set","High","Ops","2 h","AED 150","Cheaper conversions","Retargeting ROAS","Audiences ≥ 1,000"],
+  ["Daily Stories + 4–5 Reels/week, cross-post TikTok/Shorts","High","Ruba + editor","Ongoing","incl. editing","Organic traffic","Bio link clicks, site sessions","Calendar"],
+  ["Test 3 message angles (UAE life / no alphabet / White Arabic)","Medium","Ops","4 weeks","within ads","Winning angle","CTR, CPA per angle","Ads live"],
+  ["Buyer email flow incl. club offer","High","Ops","1 day","AED 0","Cross-sell","Email → club conversion","Club library"],
+  ["Record members' library to 12+ videos","High","Ruba","4 weeks","AED 0","Club ready to sell","12 videos live","Recording schedule"],
+  ["Collect 3 video testimonials","Medium","Ruba","Ongoing","AED 40","Ad creative + proof","3 videos","Happy buyers"],
+  ["Weekly review: traffic, CVR, CPA; kill/keep ads","High","Owner","30 min/week","AED 0","Better decisions","Weekly KPI sheet updated","Tracking"]
+ ],
+ "Month 3 · Optimisation & Expansion":[
+  ["Scale best ad set by ≤ 20% per 3 days if CPA ≤ target","High","Ops","Ongoing","within budget","More sales at same CPA","CPA, purchases","Winning ad"],
+  ["Launch club landing page + bundle (book + 1st month AED 75)","High","Ops","2 days","AED 0","Recurring revenue","New subs, bundle take-rate","12-video library"],
+  ["Retention: release schedule, recap email, pause option","High","Ops + Ruba","1 day","AED 0","Lower churn","Monthly churn < 12%","Portal"],
+  ["Google Search long-tail test","Medium","Ops","4 weeks","AED 50–150","Test intent channel","CPA vs Meta","CVR ≥ 2%"],
+  ["Publish 4 SEO articles from keyword list","Medium","Ruba/Ops","4 weeks","AED 0","Organic traffic","Impressions in Search Console","SEO basics"],
+  ["Corporate pilot outreach (10 UAE employers)","Medium","Ruba","2 h/week","AED 0","First B2B conversation","1 pilot agreed","LinkedIn profile"],
+  ["Survey buyers: what next? (phrase packs, live sessions)","Medium","Ops","1 day","AED 0","Evidence for next product","Survey responses ≥ 30","Buyer list"],
+  ["Write 6-month plan from actual data","High","Owner","1 day","AED 0","Focused next phase","Plan written","3 months of data"]
+ ]
+};
+
+const CHECKLIST = ["Stripe switched from sandbox to live mode","Real test purchase + refund completed","Public business name / statement descriptor set","Apple Pay / Google Pay enabled","AED 55 shown consistently (with honest reference)","Test video, 'Test' FAQ and 'weqwe' removed","'2 videos' vs '1' conflict fixed; typos fixed","GA4 installed with purchase event","Meta Pixel + purchase event verified","UTM links in all bios","Ruba video + 3 audio samples on book page","10 genuine reviews collected","Lead magnet + 5-email sequence live","Subscription terms + cancel flow published","20 Reels batch-recorded","Sitemap, robots.txt, meta descriptions, OG image","Members' library reaches 12 videos","First Meta Sales campaign launched"];
+
+const KPIS = [
+ ["Website visitors","Leading","Unique users on site","GA4 › Users","1,500 / month"],
+ ["Product page visits","Leading","Users who view the book or club page","GA4 › Pages","600 / month"],
+ ["Conversion rate","Leading","Purchases ÷ product page visitors","Stripe orders ÷ GA4 page users","2–3%"],
+ ["E-book purchases","Result","Paid book orders","Stripe › Payments","25 / month"],
+ ["New subscriptions","Result","New paying club members","Stripe › Subscriptions","10 / month"],
+ ["Active subscribers","Result","Paying members at month end","Stripe › Subscriptions (active)","10 (first launch month)"],
+ ["Subscription cancellations (churn)","Result","Cancelled ÷ active at start of month","Stripe","< 12%"],
+ ["Monthly recurring revenue (MRR)","Result","Active subs × AED 30","Stripe","AED 300"],
+ ["Total revenue","Result","All money charged in the month","Stripe (gross) and net payouts","≈ AED 1,600"],
+ ["Average order value","Result","Revenue ÷ orders","Stripe","AED 55–60"],
+ ["Customer acquisition cost (CAC)","Result","Marketing spend ÷ new paying customers","Ad + tool spend ÷ Stripe new customers","≤ AED 35"],
+ ["Return on ad spend (ROAS)","Result","Ad-attributed revenue ÷ ad spend","Meta Ads Manager + UTM in GA4","≥ 1.5×"],
+ ["Email subscribers","Leading","Opted-in leads","Email tool","300 total"],
+ ["Organic search traffic","Leading","Visits from Google/Bing","GA4 › Organic Search; Search Console","100 / month"],
+ ["Social media traffic","Leading","Site visits from IG/TikTok/YouTube","GA4 + UTM","700 / month"],
+ ["Customer retention","Result","% of subscribers still active after 3 months","Stripe cohort export","≥ 60%"]
+];
+
+const QA = [
+ ["What should Miss Ruba Arabic prioritise immediately?","Making the store able to sell and be trusted: live Stripe checkout, one consistent price, no test content, real reviews and tracking. Marketing before this is wasted."],
+ ["Which product should get the most marketing attention initially?","The e-book. It is a single low-risk purchase, already exists in full, and every buyer becomes a warm prospect for the club. Promote the club only once 12+ members' videos exist."],
+ ["Which audience first?","English-speaking expats living in the UAE, especially customer-facing workers and family-connected learners. They have daily reasons to speak, pay in AED, and can be targeted precisely with Meta ads."],
+ ["Which marketing channel first?","Instagram Reels with Ruba on camera, supported by a small Meta Sales campaign and retargeting. Cross-post the same videos to TikTok and YouTube Shorts at no extra cost."],
+ ["How should the AED 55 e-book be promoted?","As 'start speaking tonight': situational Reels ending in 'the full audio is in the book', a sales page with audio samples and Ruba's video, an honest launch price, and email follow-up from a free phrase lead magnet."],
+ ["How should the AED 30 subscription be promoted?","As 'less than one private lesson for a whole month': 60-s previews of real lessons, a clear release schedule, cancel-anytime terms, and the book + first-month bundle. Sell it mostly to existing buyers and email subscribers first."],
+ ["How can one customer become a long-term subscriber?","Thank-you-page offer, day-10 email, a fixed weekly release rhythm, monthly 'you learned X phrases' recaps, an annual plan, a pause option, occasional live Q&A, and Ruba replying personally."],
+ ["Which website improvements will have the greatest impact?","Live checkout, consistent pricing, removal of test content, audio samples + Ruba video on the book page, genuine reviews, a dedicated club page, and tracking."],
+ ["What are the biggest competitive advantages?","No alphabet required + real native-voice audio + White Arabic understood across countries + a real, reachable teacher + UAE-specific situations, at a price below one private lesson."],
+ ["What should the business avoid spending money on?","Agencies and retainers, mobile apps or a custom LMS, paid SEO tools, TikTok/Google ads before Meta is proven, boosting posts for likes, and building many new products before the first two sell."],
+ ["What should be reviewed every month?","Purchases, new subs, active subs, churn, MRR, total revenue, conversion rate on the book page, CAC and ROAS, email list growth and traffic by source, all in one sheet fed by Stripe and GA4."]
+];
+
+const SOURCES = [
+ ["Miss Ruba Arabic: home page (observed 14 Dec 2026)","https://missrubaarabic.com/en"],
+ ["Miss Ruba Arabic: Easy Arabic with Ruba book page","https://missrubaarabic.com/en/books/first-book"],
+ ["Miss Ruba Arabic: videos & subscription","https://missrubaarabic.com/en/videos"],
+ ["Miss Ruba Arabic: free phrases","https://missrubaarabic.com/en/phrases"],
+ ["Miss Ruba Arabic: FAQ","https://missrubaarabic.com/en/faq"],
+ ["Miss Ruba Arabic: terms","https://missrubaarabic.com/en/legal/terms"],
+ ["Miss Ruba Arabic: refund policy","https://missrubaarabic.com/en/legal/refunds"],
+ ["Stripe UAE pricing","https://stripe.com/ae/pricing"],
+ ["Stripe support: how much does Stripe cost in the UAE","https://support.stripe.com/questions/how-much-does-stripe-cost-in-the-uae"],
+ ["Superads: Facebook ads CPC, UAE (modelled estimate)","https://www.superads.ai/facebook-ads-costs/cpc-cost-per-click/united-arab-emirates"],
+ ["Superads: Facebook ads CPM, UAE (modelled estimate)","https://www.superads.ai/facebook-ads-costs/cpm-cost-per-mille/united-arab-emirates"],
+ ["Global Media Insight: UAE population statistics (secondary estimate)","https://www.globalmediainsight.com/blog/uae-population-statistics/"],
+ ["Wikipedia: Expatriates in the United Arab Emirates (secondary)","https://en.wikipedia.org/wiki/Expatriates_in_the_United_Arab_Emirates"]
+];
+
+/* ============ FINANCIAL MODEL ============ */
+const PRICE_BOOK=55, PRICE_SUB=30, INTL=0.30;
+const fee = p => p*0.029 + 1 + p*0.01*INTL;
+const SCN = {
+ conservative:{label:"Conservative",book:[5,35],subStart:3,newSub:[3,15],churn:0.15,mkt:[400,600],color:"#9a8fa8"},
+ moderate:{label:"Moderate",book:[12,80],subStart:3,newSub:[8,40],churn:0.10,mkt:[700,950],color:"#6b3a96"},
+ ambitious:{label:"Ambitious",book:[20,180],subStart:3,newSub:[15,100],churn:0.08,mkt:[950,950],color:"#b8892b"}
+};
+function lerp(a,b,i){return Math.round(a+(b-a)*i/11)}
+function runModel(s){
+ const rows=[];let active=0;
+ for(let m=1;m<=12;m++){
+  const i=m-1, books=lerp(s.book[0],s.book[1],i);
+  const newS = m<s.subStart?0:Math.round(s.newSub[0]+(s.newSub[1]-s.newSub[0])*(m-s.subStart)/(12-s.subStart));
+  const churned=Math.round(active*s.churn);
+  active=active-churned+newS;
+  const ebookRev=books*PRICE_BOOK, mrr=active*PRICE_SUB, total=ebookRev+mrr;
+  const fees=books*fee(PRICE_BOOK)+active*fee(PRICE_SUB);
+  const mkt=lerp(s.mkt[0],s.mkt[1],i);
+  const contrib=total-fees-mkt;
+  const cac=mkt/Math.max(1,books+newS);
+  rows.push({m,books,newS,churned,active,ebookRev,mrr,total,fees,mkt,contrib,cac});
+ }
+ return rows;
+}
+const RESULTS={};for(const k in SCN)RESULTS[k]=runModel(SCN[k]);
+const fmt=n=>Math.round(n).toLocaleString("en-US");
+const aed=n=>"AED "+fmt(n);
+
+/* ============ RENDER ============ */
+const $=s=>document.querySelector(s);
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+
+// Exec MRR
+$("#exMrr").textContent=aed(RESULTS.moderate[11].mrr);
+
+// Market
+$("#marketContent").innerHTML=MARKET.html;
+
+// Competitors table
+(function(){
+ const tb=$("#compTable tbody");
+ tb.innerHTML=COMPETITORS.map(c=>`<tr><td><b>${esc(c.name)}</b><br><a href="${esc(c.url)}" target="_blank" rel="noopener" class="small">${esc(c.url.replace(/^https?:\/\//,''))}</a></td><td><span class="tag ${c.type.startsWith('Direct')?'t-red':c.type==='Indirect'?'t-amber':c.type==='Subject'?'t-gold':'t-grey'}">${esc(c.type)}</span></td><td class="small">${esc(c.audience)}</td><td class="small">${c.price}</td><td class="small">${esc(c.approach)}</td><td class="small">${esc(c.strengths)}</td><td class="small">${esc(c.weak)}</td><td class="small">${esc(c.opp)}</td></tr>`).join("");
+ $("#compSearch").addEventListener("input",e=>{const q=e.target.value.toLowerCase();tb.querySelectorAll("tr").forEach(r=>r.style.display=r.textContent.toLowerCase().includes(q)?"":"none")});
+})();
+
+// Scorecard
+const CRIT=[["Brand",10],["Website",15],["Portfolio",15],["Pricing",10],["Social",10],["SEO",10],["Learning",10],["Acquisition",10],["Retention",10]];
+const SCORED=COMPETITORS.filter(c=>c.scores).map(c=>({name:c.short||c.name,scores:c.scores,flags:c.flags||[],total:c.scores.reduce((a,v,i)=>a+v*CRIT[i][1],0)/10})).sort((a,b)=>b.total-a.total);
+(function(){
+ $("#scoreTable thead").innerHTML="<tr><th>Brand</th>"+CRIT.map(c=>`<th class="num">${c[0]}<br><span style="font-weight:400">${c[1]}%</span></th>`).join("")+"<th class='num'>Score /100</th><th></th></tr>";
+ $("#scoreTable tbody").innerHTML=SCORED.map(s=>`<tr${/Ruba/.test(s.name)?' class="highlight"':''}><td><b>${esc(s.name)}</b></td>${s.scores.map((v,i)=>`<td class="num">${v}${s.flags.includes(i)?'†':''}</td>`).join("")}<td class="num score-pill">${s.total.toFixed(0)}</td><td><div class="bar"><i style="width:${s.total}%"></i></div></td></tr>`).join("");
+})();
+
+// Personas
+$("#personaGrid").innerHTML=PERSONAS.map(p=>`<div class="card persona"><div class="rank">PRIORITY ${p.rank}</div><h3 style="margin:2px 0 4px">${esc(p.name)}</h3><p class="small muted">${esc(p.who)}</p><dl><dt>Location</dt><dd>${esc(p.loc)}</dd><dt>Motivation</dt><dd>${esc(p.mot)}</dd><dt>Problem</dt><dd>${esc(p.prob)}</dd><dt>Learning goal</dt><dd>${esc(p.goal)}</dd><dt>Buying</dt><dd>${esc(p.buy)}</dd><dt>Platforms</dt><dd>${esc(p.plat)}</dd><dt>Best product</dt><dd><span class="tag t-gold">${esc(p.prod)}</span></dd><dt>Message</dt><dd><i>${esc(p.msg)}</i></dd></dl></div>`).join("");
+
+// Ideas
+(function(){
+ const tb=$("#ideaTable tbody");
+ tb.innerHTML=IDEAS.map((r,i)=>`<tr><td>${i+1}</td>${r.map((c,j)=>`<td class="small">${j===6?`<span class="tag ${c==='E-book'?'t-gold':c==='Club'?'t-purple':'t-grey'}">${esc(c)}</span>`:esc(c)}</td>`).join("")}</tr>`).join("");
+ $("#ideaSearch").addEventListener("input",e=>{const q=e.target.value.toLowerCase();tb.querySelectorAll("tr").forEach(r=>r.style.display=r.textContent.toLowerCase().includes(q)?"":"none")});
+})();
+
+// Calendar
+(function(){
+ const days=[];const goals=["Reach","Leads","Sales","Trust","Reach"];
+ const emails={1:"Welcome email to list",5:"Email: 5 phrases + book",8:"Story poll + link sticker",12:"Email: Ruba's story",15:"Stories: review voice notes",19:"Email: what's in the book",22:"Story Q&A",26:"Email: club preview (if ready)",29:"Monthly recap email"};
+ let idx=0;
+ for(let d=1;d<=30;d++){
+  const dow=(d-1)%7; // 0=Mon
+  let post;
+  if(dow===5)post="Repost best Reel to Stories + TikTok/Shorts only";
+  else if(dow===6)post="Rest / batch-record next week";
+  else {post=IDEAS[idx%IDEAS.length][0]+" ("+IDEAS[idx%IDEAS.length][3]+")";idx++;}
+  days.push(`<tr><td>Day ${d} <span class="muted small">${["Mon","Tue","Wed","Thu","Fri","Sat","Sun"][dow]}</span></td><td class="small">${esc(post)}</td><td class="small">${esc(emails[d]||(dow<5?"Daily Story: phrase poll / BTS":"–"))}</td><td><span class="tag t-grey">${dow<5?goals[dow]:"–"}</span></td></tr>`);
+ }
+ $("#calTable tbody").innerHTML=days.join("");
+})();
+
+// Funnels
+function funnel(el,steps,colors){el.innerHTML=steps.map((s,i)=>`<div class="step" style="width:${100-i*(55/steps.length)}%;background:${colors[i%colors.length]}">${esc(s[0])}<small>${esc(s[1])}</small></div>`).join("")}
+const FC=["#4a1d6e","#5b2786","#6b3a96","#7d4ea6","#9064b5","#a47bc4","#b8892b","#c79d43","#d4b062"];
+funnel($("#ebookFunnel"),[["Instagram / TikTok / Google","Reach: phrase Reels, articles"],["Book landing page","~3% of viewers click"],["Ruba video + audio sample","Show the method works"],["Reviews & trust signals","Real names, refund terms"],["AED 55 purchase","2–3% of page visitors"],["Instant access + how-to-audio","Delivery email + library"],["Follow-up emails","Day 3, 7 (review), 10"],["Video club invitation","Target: 10–15% of buyers"]],FC);
+funnel($("#subFunnel"),[["Free educational videos","Reels, Shorts, YouTube"],["Club landing page","Sample lesson, schedule"],["8 lessons a month explained","Topics for this month"],["Teaching quality demo","60-s preview"],["AED 30/month checkout","Cancel anytime"],["Welcome email","How to watch, what's next"],["Weekly release emails","Tue + Fri"],["Monthly recap → renewal","Pause instead of cancel"]],FC);
+
+// Assumptions
+(function(){
+ const r=[["E-book sales, Month 1 → Month 12",s=>`${s.book[0]} → ${s.book[1]}`],["New subscribers per month (from Month 3)",s=>`${s.newSub[0]} → ${s.newSub[1]}`],["Monthly churn",s=>`${s.churn*100}%`],["Marketing spend (AED/month)",s=>`${s.mkt[0]} → ${s.mkt[1]}`],["Implied book page conversion (illustrative)",(s,k)=>({conservative:"1.5%",moderate:"2.5%",ambitious:"3.5%"})[k]]];
+ $("#assumpTable tbody").innerHTML=r.map(x=>`<tr><td>${x[0]}</td>${Object.keys(SCN).map(k=>`<td class="num">${x[1](SCN[k],k)}</td>`).join("")}</tr>`).join("");
+})();
+
+function renderModel(k){
+ document.querySelectorAll("[data-scn]").forEach(b=>{b.style.background=b.dataset.scn===k?"var(--purple)":"";b.style.color=b.dataset.scn===k?"#fff":""});
+ $("#modelTable tbody").innerHTML=RESULTS[k].map(r=>`<tr><td>M${r.m}</td><td class="num">${r.books}</td><td class="num">${r.newS}</td><td class="num">${r.churned}</td><td class="num">${r.active}</td><td class="num">${fmt(r.ebookRev)}</td><td class="num">${fmt(r.mrr)}</td><td class="num"><b>${fmt(r.total)}</b></td><td class="num">${fmt(r.fees)}</td><td class="num">${fmt(r.mkt)}</td><td class="num" style="color:${r.contrib<0?'var(--red)':'var(--green)'}">${fmt(r.contrib)}</td><td class="num">${fmt(r.cac)}</td></tr>`).join("");
+}
+document.querySelectorAll("[data-scn]").forEach(b=>b.addEventListener("click",()=>renderModel(b.dataset.scn)));
+renderModel("moderate");
+$("#scnSummary").innerHTML=Object.keys(SCN).map(k=>{const R=RESULTS[k];const yr=R.reduce((a,r)=>a+r.total,0);const c=R.reduce((a,r)=>a+r.contrib,0);const be=R.find(r=>r.contrib>0);return `<div class="card kpi"><div class="label">${SCN[k].label} · 12-month total</div><div class="value">${aed(yr)}</div><div class="note">Month-12 MRR ${aed(R[11].mrr)} · ${R[11].active} active subs<br>12-month gross contribution ${aed(c)}<br>First month with positive contribution: ${be?"M"+be.m:"not reached"}</div></div>`}).join("");
+
+$("#ebookScale").innerHTML=[50,100,250,500].map(n=>`<tr><td>${n}</td><td class="num">${aed(n*55)}</td><td class="num">${aed(n*(55-fee(55)))}</td><td class="num">${aed(n*80)}</td></tr>`).join("");
+$("#subScale").innerHTML=[50,100,250,500].map(n=>`<tr><td>${n}</td><td class="num">${aed(n*30)}</td><td class="num">${aed(n*(30-fee(30)))}</td><td class="num">${aed(n*30*12)}</td></tr>`).join("");
+
+// Budget
+$("#budgetTable").innerHTML=BUDGET.map(b=>`<tr><td>${esc(b[0])}</td><td class="num">${b[1]}</td><td class="small">${esc(b[2])}</td></tr>`).join("");
+$("#budgetTotal").textContent=fmt(BUDGET.reduce((a,b)=>a+ +b[1],0));
+
+// Keywords, blogs, LPs
+(function(){
+ const tb=$("#kwTable tbody");
+ tb.innerHTML=KEYWORDS.map((k,i)=>`<tr><td>${i+1}</td><td><b>${esc(k[0])}</b></td><td class="small">${esc(k[1])}</td><td class="small">${esc(k[2])}</td><td><span class="tag ${k[3].startsWith('High')?'t-red':k[3].startsWith('Medium')?'t-amber':'t-grey'}">${esc(k[3])}</span></td></tr>`).join("");
+ $("#kwSearch").addEventListener("input",e=>{const q=e.target.value.toLowerCase();tb.querySelectorAll("tr").forEach(r=>r.style.display=r.textContent.toLowerCase().includes(q)?"":"none")});
+ $("#blogList").innerHTML=BLOGS.map(b=>`<li>${esc(b)}</li>`).join("");
+ $("#lpList").innerHTML=LPS.map(b=>`<li>${esc(b)}</li>`).join("");
+})();
+
+// Roadmap
+$("#roadmapTables").innerHTML=Object.entries(ROADMAP).map(([m,rows],mi)=>`<details ${mi===0?"open":""}><summary>${esc(m)} · ${rows.length} tasks</summary><div class="body"><div class="table-wrap"><table><thead><tr><th>Task</th><th>Priority</th><th>Owner</th><th>Duration</th><th>Cost</th><th>Expected outcome</th><th>KPI</th><th>Dependencies</th></tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td class="small">${i===1?`<span class="tag ${c==='Critical'?'t-red':c==='High'?'t-amber':'t-grey'}">${esc(c)}</span>`:esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div></details>`).join("")+`<p class="small muted">*One-off freelancer setup; can come from the "testing reserve" or be done in-house to keep within budget.</p>`;
+
+// Checklist
+(function(){
+ const key="mra-checklist-v1";let st={};try{st=JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
+ const el=$("#checklist");
+ el.innerHTML=CHECKLIST.map((t,i)=>`<label class="check ${st[i]?'done':''}"><input type="checkbox" data-i="${i}" ${st[i]?'checked':''}><span>${esc(t)}</span></label>`).join("");
+ const upd=()=>{const n=Object.values(st).filter(Boolean).length;$("#checkProg").style.width=(n/CHECKLIST.length*100)+"%"};
+ el.addEventListener("change",e=>{const i=e.target.dataset.i;st[i]=e.target.checked;e.target.parentElement.classList.toggle("done",e.target.checked);try{localStorage.setItem(key,JSON.stringify(st))}catch(err){}upd()});
+ upd();
+})();
+
+// KPIs
+$("#kpiTiles").innerHTML=KPIS.filter((k,i)=>[3,4,7,10].includes(i)).map(k=>`<div class="card kpi"><div class="label">${esc(k[0])}</div><div class="value">${esc(k[4])}</div><div class="note">Target, Month 3 (moderate)</div></div>`).join("");
+$("#kpiTable tbody").innerHTML=KPIS.map(k=>`<tr><td><b>${esc(k[0])}</b></td><td><span class="tag ${k[1]==='Leading'?'t-purple':'t-gold'}">${k[1]==='Leading'?'Leading':'Result'}</span></td><td class="small">${esc(k[2])}</td><td class="small">${esc(k[3])}</td><td class="small">${esc(k[4])}</td></tr>`).join("");
+
+// QA
+$("#qaList").innerHTML=QA.map((q,i)=>`<div class="qa"><b>${i+1}. ${esc(q[0])}</b><p style="margin:4px 0 0">${esc(q[1])}</p></div>`).join("");
+
+// Sources
+$("#sourceList").innerHTML=SOURCES.concat(EXTRA_SOURCES).map(s=>`<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join("");
+
+/* ============ NAV ============ */
+$("#menuBtn").addEventListener("click",()=>document.body.classList.toggle("nav-open"));
+document.querySelectorAll(".sidebar nav a").forEach(a=>a.addEventListener("click",()=>document.body.classList.remove("nav-open")));
+const navLinks=[...document.querySelectorAll(".sidebar nav a")];
+const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}})},{rootMargin:"-20% 0px -70% 0px"});
+document.querySelectorAll("section.report").forEach(s=>obs.observe(s));
+window.addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true}));
+window.addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true"}));
+
+/* ============ CHARTS ============ */
+window.addEventListener("load",()=>{
+ if(typeof Chart==="undefined"){document.body.classList.add("no-charts");return;}
+ Chart.defaults.font.family="Inter, system-ui, sans-serif";Chart.defaults.color="#4a4552";Chart.defaults.maintainAspectRatio=false;
+ const grid={color:"#eee9f3"};
+ if(SCORED.length){
+  new Chart($("#scoreChart"),{type:"bar",data:{labels:SCORED.map(s=>s.name),datasets:[{label:"Benchmark score /100",data:SCORED.map(s=>+s.total.toFixed(1)),backgroundColor:SCORED.map(s=>/Ruba/.test(s.name)?"#b8892b":"#6b3a96"),borderRadius:6}]},options:{indexAxis:"y",plugins:{legend:{display:false}},scales:{x:{min:0,max:100,grid},y:{grid:{display:false}}}}});
+ }
+ const months=[...Array(12)].map((_,i)=>"M"+(i+1));
+ new Chart($("#revChart"),{type:"line",data:{labels:months,datasets:Object.keys(SCN).map(k=>({label:SCN[k].label,data:RESULTS[k].map(r=>Math.round(r.total)),borderColor:SCN[k].color,backgroundColor:SCN[k].color,tension:.3,pointRadius:2}))},options:{plugins:{tooltip:{callbacks:{label:c=>c.dataset.label+": AED "+fmt(c.raw)}}},scales:{y:{grid,ticks:{callback:v=>"AED "+fmt(v)}},x:{grid:{display:false}}}}});
+ new Chart($("#subChart"),{data:{labels:months,datasets:[{type:"bar",label:"Active subscribers",data:RESULTS.moderate.map(r=>r.active),backgroundColor:"#d9c9ea",yAxisID:"y1",borderRadius:4},{type:"line",label:"MRR (AED)",data:RESULTS.moderate.map(r=>r.mrr),borderColor:"#b8892b",backgroundColor:"#b8892b",tension:.3,yAxisID:"y"}]},options:{scales:{y:{position:"left",grid,ticks:{callback:v=>"AED "+fmt(v)}},y1:{position:"right",grid:{display:false}},x:{grid:{display:false}}}}});
+ new Chart($("#budgetChart"),{type:"doughnut",data:{labels:BUDGET.map(b=>b[0]),datasets:[{data:BUDGET.map(b=>+b[1]),backgroundColor:["#4a1d6e","#7d4ea6","#b8892b","#e7c873","#a99fb6","#d9c9ea"],borderWidth:2}]},options:{cutout:"58%",plugins:{legend:{position:"bottom",labels:{boxWidth:12}}}}});
+});
+setTimeout(()=>{if(typeof Chart==="undefined")document.body.classList.add("no-charts")},6000);
+</script>
+</body>
+</html>
